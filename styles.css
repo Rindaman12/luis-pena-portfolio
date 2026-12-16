@@ -859,3 +859,29 @@ h1 {
     max-width: none;
   }
 }
+
+
+/* =========================================================
+   SELECTED WORK & EXPERIENCE — UNIFIED INNER MARGINS
+   Matches the section heading inset on desktop and tablet.
+   ========================================================= */
+
+@media (min-width: 761px) {
+  .section-heading {
+    padding-inline: clamp(12px, 1.5vw, 21px);
+  }
+
+  /* 01 / Selected Work */
+  #proyectos .project-grid,
+  #proyectos > .section-footnote {
+    margin-inline: clamp(12px, 1.5vw, 21px);
+  }
+
+  /* 03 / Experience */
+  #experiencia .experience-list,
+  #experiencia > .cv-button,
+  #experiencia > .section-footnote {
+    margin-inline: clamp(12px, 1.5vw, 21px);
+  }
+}
+
