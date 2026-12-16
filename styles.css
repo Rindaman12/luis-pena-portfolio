@@ -821,3 +821,14 @@ h1 {
     padding-inline: 20px;
   }
 }
+
+/* =========================================================
+   DESKTOP SECTION HEADING INSET
+   Adds breathing room to the section index, title and
+   right-aligned description without changing mobile layout.
+   ========================================================= */
+@media (min-width: 761px) {
+  .section-heading {
+    padding-inline: clamp(24px, 3vw, 42px);
+  }
+}
