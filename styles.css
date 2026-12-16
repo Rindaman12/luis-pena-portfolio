@@ -765,3 +765,59 @@ h1 {
     font-size: 12px;
   }
 }
+
+/* =========================================================
+   FINAL GUTTER REFINEMENT — SAFE SPACE FROM VIEWPORT EDGES
+   Keeps page content comfortably inset on every screen size.
+   ========================================================= */
+
+/* Desktop: at least 64px between content and viewport edges. */
+.section-wrap {
+  width: min(var(--wrap), calc(100% - 128px));
+  margin-inline: auto;
+}
+
+.site-header {
+  padding-inline: max(64px, calc((100vw - var(--wrap)) / 2));
+}
+
+/* Tablet: maintain a clear 40px minimum gutter. */
+@media (max-width: 1000px) {
+  .section-wrap {
+    width: calc(100% - 80px);
+  }
+
+  .site-header {
+    padding-inline: 40px;
+  }
+}
+
+/* Mobile: 24px gutters, including the navigation panel. */
+@media (max-width: 760px) {
+  .section-wrap {
+    width: calc(100% - 48px);
+  }
+
+  .site-header {
+    padding-inline: 24px;
+  }
+
+  .main-nav {
+    padding-inline: 24px;
+  }
+}
+
+/* Narrow phones: never let text sit closer than 20px to the edge. */
+@media (max-width: 390px) {
+  .section-wrap {
+    width: calc(100% - 40px);
+  }
+
+  .site-header {
+    padding-inline: 20px;
+  }
+
+  .main-nav {
+    padding-inline: 20px;
+  }
+}
