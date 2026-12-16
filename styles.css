@@ -108,3 +108,623 @@ h1{font:700 clamp(36px,5vw,59px)/.99 var(--font-head);letter-spacing:-.065em;max
 /* Future demo reel component — currently unused.
    Add the video HTML described in README.md when the reel is ready. */
 .demo-reel-video{display:block;width:100%;height:auto;max-height:560px;aspect-ratio:16/9;object-fit:cover;background:#151517;border:1px solid #333337}
+
+
+
+/* =========================================================
+   DESKTOP VISUAL REFINEMENT — DECEMBER 2026
+   Wider layout, improved typography and project presentation.
+   Original design, colors and components preserved.
+   ========================================================= */
+
+/* 1. Wider content area */
+:root {
+  --wrap: 1280px;
+}
+
+.section-wrap {
+  width: min(var(--wrap), calc(100% - 80px));
+}
+
+.site-header {
+  padding-inline: max(40px, calc((100vw - var(--wrap)) / 2));
+}
+
+/* 2. General typography */
+body {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.wordmark {
+  font-size: 16px;
+}
+
+.main-nav {
+  gap: 32px;
+}
+
+.main-nav a {
+  font-size: 10px;
+}
+
+/* 3. Hero section */
+.hero {
+  padding-top: 88px;
+  padding-bottom: 58px;
+}
+
+.eyebrow,
+.section-index {
+  font-size: 10px;
+}
+
+.eyebrow {
+  gap: 12px;
+}
+
+.eyebrow-line {
+  width: 25px;
+}
+
+h1 {
+  font-size: clamp(54px, 5vw, 70px);
+  max-width: 950px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-copy {
+  max-width: 680px;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.hero-actions {
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.button {
+  min-height: 42px;
+  padding-inline: 19px;
+  font-size: 10px;
+}
+
+/* 4. Statistics */
+.stats {
+  padding-top: 26px;
+  padding-bottom: 24px;
+}
+
+.stat {
+  padding-inline: 32px;
+}
+
+.stat strong {
+  font-size: 36px;
+}
+
+.stat strong span {
+  font-size: 22px;
+}
+
+.stat p {
+  font-size: 10px;
+  margin-top: 11px;
+}
+
+/* 5. Section spacing and headings */
+.content-section {
+  padding-top: 76px;
+  padding-bottom: 76px;
+}
+
+.section-heading {
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+.section-heading > p {
+  font-size: 13px;
+  max-width: 340px;
+  line-height: 1.7;
+}
+
+/* 6. Selected projects */
+.project-grid {
+  gap: 30px 22px;
+}
+
+.project-visual {
+  height: 190px;
+  padding: 15px;
+}
+
+.visual-tag {
+  font-size: 9px;
+}
+
+.visual-center {
+  font-size: 21px;
+}
+
+.visual-play {
+  font-size: 17px;
+}
+
+.project-meta {
+  margin-top: 12px;
+  font-size: 9px;
+}
+
+.project-card h3 {
+  font-size: 16px;
+  line-height: 1.4;
+  margin-top: 9px;
+  margin-bottom: 6px;
+}
+
+.project-card > p {
+  font-size: 13px;
+  line-height: 1.65;
+  max-width: 100%;
+}
+
+.section-footnote {
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 24px;
+}
+
+/* 7. Services */
+.service-grid {
+  gap: 20px;
+}
+
+.service-card {
+  padding: 24px 22px;
+  min-height: 190px;
+}
+
+.service-number {
+  font-size: 10px;
+}
+
+.service-card h3 {
+  font-size: 18px;
+  margin-top: 22px;
+  margin-bottom: 11px;
+}
+
+.service-card p {
+  font-size: 13px;
+  line-height: 1.75;
+  max-width: 340px;
+}
+
+.service-arrow {
+  font-size: 16px;
+}
+
+/* 8. Brand strip */
+.brands {
+  padding-top: 24px;
+  padding-bottom: 23px;
+}
+
+.brand-list {
+  margin-top: 20px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  gap: 28px;
+}
+
+.brands > p {
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* 9. Experience */
+.experience-section {
+  padding-top: 72px;
+}
+
+.experience-item {
+  grid-template-columns: 210px 1fr;
+  gap: 30px;
+  padding: 23px 0;
+}
+
+.experience-item time {
+  font-size: 10px;
+}
+
+.experience-item h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.experience-item p {
+  font-size: 13px;
+  line-height: 1.75;
+  max-width: 850px;
+}
+
+/* 10. About */
+.about-section {
+  padding-top: 72px;
+  padding-bottom: 72px;
+  gap: 80px;
+}
+
+.about-section h2 {
+  font-size: 42px;
+}
+
+.about-copy p {
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.software {
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.software span {
+  padding: 7px 11px;
+  font-size: 10px;
+}
+
+/* 11. Contact */
+.contact-section {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.contact-section h2 {
+  font-size: clamp(48px, 5vw, 64px);
+  margin: 17px 0;
+}
+
+.contact-section > p {
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 580px;
+  margin-bottom: 25px;
+}
+
+.contact-links {
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.contact-links a {
+  font-size: 11px;
+}
+
+/* 12. Footer */
+.site-footer {
+  min-height: 82px;
+}
+
+.site-footer > span {
+  font-size: 9px;
+}
+
+/* 13. Project detail dialog */
+.project-dialog {
+  width: min(620px, calc(100% - 40px));
+  padding: 38px;
+}
+
+.project-dialog h2 {
+  font-size: 34px;
+}
+
+.project-dialog > p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.dialog-role {
+  font-size: 13px;
+  padding: 16px 0;
+}
+
+.project-dialog .dialog-note {
+  font-size: 11px;
+}
+
+/* =========================================================
+   RESPONSIVE ADJUSTMENTS
+   Keep the design comfortable on tablets and mobile screens.
+   ========================================================= */
+
+@media (max-width: 1000px) {
+  .section-wrap {
+    width: calc(100% - 56px);
+  }
+
+  .site-header {
+    padding-inline: 28px;
+  }
+
+  h1 {
+    font-size: clamp(48px, 6.5vw, 62px);
+  }
+
+  .project-grid {
+    gap: 25px 16px;
+  }
+
+  .project-visual {
+    height: 165px;
+  }
+
+  .experience-item {
+    grid-template-columns: 175px 1fr;
+    gap: 20px;
+  }
+
+  .about-section {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 760px) {
+  .section-wrap {
+    width: calc(100% - 36px);
+  }
+
+  .site-header {
+    padding-inline: 18px;
+  }
+
+  .wordmark {
+    font-size: 14px;
+  }
+
+  .main-nav {
+    gap: 17px;
+  }
+
+  .main-nav a {
+    font-size: 10px;
+  }
+
+  .hero {
+    padding-top: 52px;
+    padding-bottom: 35px;
+  }
+
+  h1 {
+    font-size: clamp(38px, 9vw, 52px);
+    line-height: 1.02;
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+
+  .eyebrow,
+  .section-index {
+    font-size: 9px;
+  }
+
+  .hero-copy {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .button {
+    min-height: 39px;
+    font-size: 9px;
+  }
+
+  .stats {
+    padding: 17px 0;
+  }
+
+  .stat {
+    padding-inline: 10px;
+  }
+
+  .stat strong {
+    font-size: 25px;
+  }
+
+  .stat strong span {
+    font-size: 16px;
+  }
+
+  .stat p {
+    font-size: 7px;
+    line-height: 1.5;
+  }
+
+  .content-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .section-heading {
+    margin-bottom: 22px;
+  }
+
+  .section-heading h2 {
+    font-size: 29px;
+  }
+
+  .section-heading > p {
+    font-size: 12px;
+    margin-top: 9px;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 12px;
+  }
+
+  .project-visual {
+    height: 140px;
+    padding: 10px;
+  }
+
+  .visual-tag {
+    font-size: 7px;
+  }
+
+  .visual-center {
+    font-size: 15px;
+  }
+
+  .project-meta {
+    font-size: 7px;
+  }
+
+  .project-card h3 {
+    font-size: 13px;
+  }
+
+  .project-card > p {
+    font-size: 11px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .service-card {
+    min-height: 145px;
+    padding: 19px;
+  }
+
+  .service-card h3 {
+    font-size: 16px;
+    margin-top: 12px;
+  }
+
+  .service-card p {
+    font-size: 12px;
+  }
+
+  .brand-list {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 13px 22px;
+    font-size: 13px;
+  }
+
+  .brands > p {
+    font-size: 10px;
+  }
+
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    padding: 17px 0;
+  }
+
+  .experience-item time {
+    font-size: 9px;
+  }
+
+  .experience-item h3 {
+    font-size: 14px;
+  }
+
+  .experience-item p {
+    font-size: 12px;
+  }
+
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .about-section h2 {
+    font-size: 34px;
+  }
+
+  .about-copy p {
+    font-size: 12px;
+  }
+
+  .software span {
+    font-size: 9px;
+  }
+
+  .contact-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .contact-section h2 {
+    font-size: 43px;
+  }
+
+  .contact-section > p {
+    font-size: 12px;
+  }
+
+  .contact-links {
+    gap: 19px;
+  }
+
+  .contact-links a {
+    font-size: 10px;
+  }
+
+  .site-footer {
+    min-height: auto;
+    padding-top: 17px;
+    padding-bottom: 17px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .site-footer > span {
+    font-size: 8px;
+  }
+
+  .project-dialog {
+    padding: 27px;
+  }
+
+  .project-dialog h2 {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 390px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-visual {
+    height: 170px;
+  }
+
+  .stat strong {
+    font-size: 21px;
+  }
+
+  .stat p {
+    font-size: 6px;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+  }
+}
+
