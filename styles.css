@@ -862,54 +862,75 @@ h1 {
 
 
 /* =========================================================
-   SELECTED WORK & EXPERIENCE — UNIFIED INNER MARGINS
-   Matches the section heading inset on desktop and tablet.
+   FINAL CONTENT ALIGNMENT — SELECTED WORK & EXPERIENCE
+   Desktop-only correction based on the current index.html.
+   Experience separators remain full width; only their text
+   content receives the shared inner inset.
    ========================================================= */
-
 @media (min-width: 761px) {
-  .section-heading {
-    padding-inline: clamp(12px, 1.5vw, 21px);
+  :root {
+    --content-inset: clamp(16px, 1.5vw, 22px);
+  }
+
+  /* Keep the section's outer width intact; inset its contents. */
+  #proyectos,
+  #experiencia {
+    padding-inline: 0;
   }
 
   /* 01 / Selected Work */
-  #proyectos .project-grid,
+  #proyectos > .section-heading {
+    padding-inline: var(--content-inset);
+  }
+
+  #proyectos > .project-grid,
   #proyectos > .section-footnote {
-    margin-inline: clamp(12px, 1.5vw, 21px);
+    margin-inline: var(--content-inset);
   }
 
-  /* 03 / Experience */
-  #experiencia .experience-list,
-  #experiencia > .cv-button,
-  #experiencia > .section-footnote {
-    margin-inline: clamp(12px, 1.5vw, 21px);
-  }
-}
-
-
-/* =========================================================
-   EXPERIENCE — FINAL ALIGNMENT
-   Inset text while keeping dividers full width.
-   ========================================================= */
-
-@media (min-width: 761px) {
-  /* Align the section description with the heading */
-  .experience-section .section-heading {
-    padding-inline: clamp(12px, 1.5vw, 21px);
+  /* 03 / Experience: heading copy aligned with the content. */
+  #experiencia > .section-heading {
+    padding-inline: var(--content-inset);
   }
 
-  .experience-section .section-heading > p {
-    padding-right: 0;
-    margin-right: 0;
-  }
-
-  /* Keep divider lines at the full section width */
-  .experience-section .experience-list {
+  /* Do not inset the list itself: its top and bottom rules span
+     the full section width. Inset each row's content instead. */
+  #experiencia > .experience-list {
     margin-inline: 0;
   }
 
-  /* Apply the inner margin to the content, not the borders */
-  .experience-section .experience-item {
-    padding-inline: clamp(12px, 1.5vw, 21px);
+  #experiencia .experience-item {
+    padding-inline: var(--content-inset);
+  }
+
+  #experiencia > .cv-button,
+  #experiencia > .section-footnote {
+    margin-inline: var(--content-inset);
+  }
+
+  /* Brands, About and Contact share the same inset. */
+  .brands,
+  .about-section,
+  .contact-section {
+    padding-inline: var(--content-inset);
+  }
+
+  .brand-list {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    column-gap: 16px;
+  }
+
+  .brand-list > * {
+    flex: 0 1 auto;
+    white-space: nowrap;
+  }
+
+  .brands > p {
+    width: 100%;
+    max-width: none;
   }
 }
-
