@@ -728,3 +728,67 @@ h1 {
   }
 }
 
+
+/* =========================================================
+   SECTION SPACING & BRAND DISTRIBUTION REFINEMENT
+   ========================================================= */
+
+/* 1. Selected Work → Services separator */
+#proyectos {
+  padding-bottom: 40px;
+}
+
+.services-section {
+  border-top: 1px solid var(--line);
+  padding-top: 48px;
+}
+
+/* 2. Brands & Projects layout */
+.brand-list {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: clamp(32px, 7vw, 100px);
+  row-gap: 18px;
+  margin-top: 22px;
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
+}
+
+.brand-list span {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+/* 3. Responsive brand spacing */
+@media (max-width: 1000px) {
+  .brand-list {
+    column-gap: 42px;
+    row-gap: 16px;
+  }
+}
+
+@media (max-width: 760px) {
+  #proyectos {
+    padding-bottom: 30px;
+  }
+
+  .services-section {
+    padding-top: 38px;
+  }
+
+  .brand-list {
+    column-gap: 24px;
+    row-gap: 14px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 390px) {
+  .brand-list {
+    column-gap: 18px;
+    font-size: 12px;
+  }
+}
+
