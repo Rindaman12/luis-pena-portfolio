@@ -19,7 +19,9 @@ nav?.querySelectorAll("a").forEach(link => {
 });
 
 const yearElement = document.querySelector("#year");
-if (yearElement) yearElement.textContent = new Date().getFullYear();
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
 
 
 /* =========================================================
@@ -35,25 +37,25 @@ const projects = {
   },
 
   "navidad-tigo": {
-    category: "ADVERTISING · SEASONAL DYNAMICS",
+    category: "ADVERTISING · SEASONAL CAMPAIGN",
     title: "Christmas with Tigo",
     description: "Seasonal audiovisual content developed for Tigo's Christmas campaign and digital communication. The selected project results recorded 441K views.",
     role: "Audiovisual content creation for a seasonal campaign."
   },
 
- "gaitas": {
-  category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
-  title: "San Ignacio Gaitas Social Media Dynamics",
-  description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
-  role: "Audiovisual content creation for social media."
-},
+  "gaitas": {
+    category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
+    title: "San Ignacio Gaitas Social Media Dynamics",
+    description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
+    role: "Audiovisual content creation for social media."
+  },
 
   "once-once": {
-  category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
-  title: "Once Once Social Media Dynamics",
-  description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
-  role: "Audiovisual content creation for social media."
-},
+    category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
+    title: "Once Once Social Media Dynamics",
+    description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
+    role: "Audiovisual content creation for social media."
+  },
 
   "panque": {
     category: "COMMERCIAL CONTENT",
@@ -77,6 +79,11 @@ const projects = {
   }
 };
 
+
+/* =========================================================
+   SELECTED WORK — PROJECT DIALOG
+   ========================================================= */
+
 const dialog = document.querySelector("#project-dialog");
 const dialogCategory = document.querySelector("#dialog-category");
 const dialogTitle = document.querySelector("#dialog-title");
@@ -86,12 +93,24 @@ const dialogRole = document.querySelector("#dialog-role");
 document.querySelectorAll("[data-project]").forEach(button => {
   button.addEventListener("click", () => {
     const project = projects[button.dataset.project];
+
     if (!project || !dialog) return;
 
-    if (dialogCategory) dialogCategory.textContent = project.category;
-    if (dialogTitle) dialogTitle.textContent = project.title;
-    if (dialogDescription) dialogDescription.textContent = project.description;
-    if (dialogRole) dialogRole.textContent = project.role;
+    if (dialogCategory) {
+      dialogCategory.textContent = project.category;
+    }
+
+    if (dialogTitle) {
+      dialogTitle.textContent = project.title;
+    }
+
+    if (dialogDescription) {
+      dialogDescription.textContent = project.description;
+    }
+
+    if (dialogRole) {
+      dialogRole.textContent = project.role;
+    }
 
     dialog.showModal();
   });
@@ -102,7 +121,9 @@ document.querySelector(".dialog-close")?.addEventListener("click", () => {
 });
 
 dialog?.addEventListener("click", event => {
-  if (event.target === dialog) dialog.close();
+  if (event.target === dialog) {
+    dialog.close();
+  }
 });
 
 
@@ -168,18 +189,18 @@ const brandGalleries = {
     ]
   },
 
- "once-once": {
-  name: "Once Once",
-  category: "SOCIAL MEDIA DYNAMICS",
-  description: "Audiovisual content created for social media dynamics by Once Once.",
-  projects: [
-    {
-      title: "Once Once Social Media Dynamics",
-      description: "Promotional video content created for a social media dynamic at San Ignacio Shopping Mall.",
-      instagram: ""
-    }
-  ]
-},
+  "once-once": {
+    name: "Once Once",
+    category: "SOCIAL MEDIA DYNAMICS",
+    description: "Audiovisual content created for social media dynamics by Once Once.",
+    projects: [
+      {
+        title: "Once Once Social Media Dynamics",
+        description: "Promotional video content created for a social media dynamic at San Ignacio Shopping Mall.",
+        instagram: ""
+      }
+    ]
+  },
 
   "toyota": {
     name: "Toyota",
@@ -283,7 +304,7 @@ const brandGalleries = {
 
 
 /* =========================================================
-   BRAND GALLERY — RENDERING
+   BRAND GALLERY — ELEMENTS
    ========================================================= */
 
 const galleryDialog = document.querySelector("#gallery-dialog");
@@ -291,6 +312,36 @@ const galleryTitle = document.querySelector("#gallery-title");
 const galleryCategory = document.querySelector("#gallery-category");
 const galleryDescription = document.querySelector("#gallery-description");
 const galleryGrid = document.querySelector("#gallery-grid");
+
+
+/* =========================================================
+   STOP GALLERY VIDEOS
+   Removing the iframe stops playback completely.
+   ========================================================= */
+
+function stopGalleryVideos() {
+  galleryGrid?.querySelectorAll("iframe").forEach(iframe => {
+    try {
+      iframe.contentWindow?.postMessage(
+        JSON.stringify({
+          event: "command",
+          func: "stopVideo",
+          args: []
+        }),
+        "*"
+      );
+    } catch (error) {
+      // The iframe may already be unavailable.
+    }
+
+    iframe.remove();
+  });
+}
+
+
+/* =========================================================
+   CREATE INDIVIDUAL GALLERY PROJECT
+   ========================================================= */
 
 function createGalleryProject(project) {
   const article = document.createElement("article");
@@ -301,11 +352,14 @@ function createGalleryProject(project) {
 
   if (project.video) {
     const iframe = document.createElement("iframe");
-    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(project.video)}`;
+
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(project.video)}?enablejsapi=1`;
     iframe.title = project.title;
     iframe.loading = "lazy";
+
     iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
     iframe.allowFullscreen = true;
+
     media.appendChild(iframe);
   } else {
     media.textContent = "VIDEO / IMAGE PLACEHOLDER";
@@ -321,26 +375,45 @@ function createGalleryProject(project) {
 
   if (project.instagram) {
     const instagramLink = document.createElement("a");
+
     instagramLink.className = "instagram-link";
     instagramLink.href = project.instagram;
     instagramLink.target = "_blank";
     instagramLink.rel = "noopener noreferrer";
     instagramLink.textContent = "VIEW ON INSTAGRAM ↗";
+
     article.appendChild(instagramLink);
   }
 
   return article;
 }
 
+
+/* =========================================================
+   OPEN BRAND GALLERY
+   One project = full-width layout.
+   Multiple projects = existing grid layout.
+   ========================================================= */
+
 function openBrandGallery(brandId) {
   const brand = brandGalleries[brandId];
 
   if (!brand || !galleryDialog || !galleryGrid) return;
 
+  // Stop and remove any previous video players.
+  stopGalleryVideos();
+
   galleryTitle.textContent = brand.name;
   galleryCategory.textContent = brand.category;
   galleryDescription.textContent = brand.description;
+
   galleryGrid.replaceChildren();
+
+  // Apply a special layout when there is only one project.
+  galleryGrid.classList.toggle(
+    "single-project",
+    brand.projects.length === 1
+  );
 
   if (brand.projects.length) {
     brand.projects.forEach(project => {
@@ -348,12 +421,16 @@ function openBrandGallery(brandId) {
     });
   } else {
     const emptyMessage = document.createElement("p");
+
     emptyMessage.className = "gallery-empty";
     emptyMessage.textContent = "Projects for this client will be added soon.";
+
     galleryGrid.appendChild(emptyMessage);
   }
 
-  galleryDialog.showModal();
+  if (!galleryDialog.open) {
+    galleryDialog.showModal();
+  }
 }
 
 
@@ -369,12 +446,17 @@ document.querySelectorAll("[data-brand]").forEach(button => {
 
 
 /* =========================================================
-   GALLERY DIALOG — CLOSE BEHAVIOR
+   GALLERY DIALOG — CLOSE BUTTON
    ========================================================= */
 
 document.querySelector(".gallery-close")?.addEventListener("click", () => {
   galleryDialog?.close();
 });
+
+
+/* =========================================================
+   GALLERY DIALOG — CLICK OUTSIDE
+   ========================================================= */
 
 galleryDialog?.addEventListener("click", event => {
   if (event.target === galleryDialog) {
@@ -382,12 +464,16 @@ galleryDialog?.addEventListener("click", event => {
   }
 });
 
+
 /* =========================================================
-   STOP VIDEOS WHEN GALLERY CLOSES
+   GALLERY DIALOG — STOP PLAYBACK ON EVERY CLOSE
+   Covers X button, backdrop click and Escape key.
    ========================================================= */
 
 galleryDialog?.addEventListener("close", () => {
-  galleryGrid?.querySelectorAll("iframe").forEach(iframe => {
-    iframe.src = "about:blank";
-  });
+  stopGalleryVideos();
+
+  // Clear the gallery so no old player remains in the DOM.
+  galleryGrid?.replaceChildren();
+  galleryGrid?.classList.remove("single-project");
 });
