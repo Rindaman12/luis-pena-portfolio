@@ -1307,3 +1307,104 @@ h1 {
   width: 100%;
   height: 100%;
 }
+
+/* =========================================================
+   GALLERY DIALOG — FIXED WINDOW & RESPONSIVE LAYOUT
+   ========================================================= */
+
+/* Keep the gallery window fixed and centered */
+#gallery-dialog[open] {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  width: min(1200px, calc(100vw - 64px));
+  max-width: none;
+  max-height: calc(100dvh - 48px);
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Only gallery content scrolls */
+#gallery-grid {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+/* Desktop gallery layout */
+@media (min-width: 761px) {
+  #gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Single project uses the full available width */
+  #gallery-grid.single-project {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  #gallery-grid.single-project .gallery-project {
+    width: 100%;
+    max-width: none;
+  }
+
+  #gallery-grid.single-project .gallery-project-media {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+  }
+
+  #gallery-grid.single-project .gallery-project-media iframe {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* =========================================================
+   MOBILE GALLERY
+   ========================================================= */
+
+@media (max-width: 760px) {
+  #gallery-dialog[open] {
+    width: calc(100vw - 24px);
+    max-width: none;
+    max-height: calc(100dvh - 24px);
+  }
+
+  #gallery-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Single-video galleries: larger vertical presentation */
+  #gallery-grid.single-project {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  #gallery-grid.single-project .gallery-project {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #gallery-grid.single-project .gallery-project-media {
+    width: min(100%, 440px);
+    aspect-ratio: 9 / 16;
+    height: auto;
+    max-height: 65svh;
+    margin-inline: auto;
+  }
+
+  #gallery-grid.single-project .gallery-project-media iframe {
+    width: 100%;
+    height: 100%;
+  }
+}
