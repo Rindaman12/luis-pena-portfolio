@@ -1,3 +1,8 @@
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
 
@@ -16,6 +21,11 @@ nav?.querySelectorAll("a").forEach(link => {
 const yearElement = document.querySelector("#year");
 if (yearElement) yearElement.textContent = new Date().getFullYear();
 
+
+/* =========================================================
+   SELECTED WORK — PROJECT DETAILS
+   ========================================================= */
+
 const projects = {
   "tigo-semana-santa": {
     category: "ADVERTISING · DIGITAL CAMPAIGN",
@@ -23,36 +33,42 @@ const projects = {
     description: "A seasonal digital campaign supported by audiovisual content for social platforms. The selected campaign results recorded 580.9K views.",
     role: "Audiovisual content creation for a digital campaign."
   },
+
   "navidad-tigo": {
     category: "ADVERTISING · SEASONAL CAMPAIGN",
     title: "Christmas with Tigo",
     description: "Seasonal audiovisual content developed for Tigo's Christmas campaign and digital communication. The selected project results recorded 441K views.",
     role: "Audiovisual content creation for a seasonal campaign."
   },
+
   "gaitas": {
     category: "DIGITAL CONTENT · BRAND ACTIVATION",
     title: "San Ignacio Gaitas Activations",
     description: "Promotional audiovisual content connected to the San Ignacio Gaitas activations. The selected project results recorded 175K views.",
     role: "Promotional audiovisual content creation."
   },
+
   "once-once": {
     category: "DIGITAL ADVERTISING · BRAND ACTIVATION",
     title: "Once Once San Ignacio Mall Activation",
     description: "Promotional video content created around a Once Once activation at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
     role: "Audiovisual content creation for a brand activation."
   },
+
   "panque": {
     category: "COMMERCIAL CONTENT",
     title: "Provocación Panque",
     description: "A commercial audiovisual piece developed for brand communication. The selected project results recorded 86.4K views.",
     role: "Commercial audiovisual content creation."
   },
+
   "2100": {
     category: "VERTICAL SERIES · DYSTOPIAN FICTION",
     title: "2100 — Efecto Pigmalión Producciones",
     description: "A dystopian vertical series developed as an audiovisual narrative project, with a related theatrical stage production.",
     role: "Director of Photography, video editor and screenwriter for the series; assistant theatre director for the stage production."
   },
+
   "tjireh": {
     category: "CINEMA & THEATRE · CARACAS",
     title: "T-Jireh School",
@@ -71,16 +87,297 @@ document.querySelectorAll("[data-project]").forEach(button => {
   button.addEventListener("click", () => {
     const project = projects[button.dataset.project];
     if (!project || !dialog) return;
+
     if (dialogCategory) dialogCategory.textContent = project.category;
     if (dialogTitle) dialogTitle.textContent = project.title;
     if (dialogDescription) dialogDescription.textContent = project.description;
     if (dialogRole) dialogRole.textContent = project.role;
+
     dialog.showModal();
   });
 });
 
-document.querySelector(".dialog-close")?.addEventListener("click", () => dialog?.close());
+document.querySelector(".dialog-close")?.addEventListener("click", () => {
+  dialog?.close();
+});
 
 dialog?.addEventListener("click", event => {
   if (event.target === dialog) dialog.close();
+});
+
+
+/* =========================================================
+   INSTAGRAM LINKS — SELECTED WORK
+   Add the original Instagram publication URL for each video.
+   Leave empty to keep the link hidden.
+   ========================================================= */
+
+const selectedInstagramLinks = {
+  "tigo-semana-santa": "",
+  "navidad-tigo": "",
+  "gaitas": "",
+  "once-once": "",
+  "panque": "",
+  "2100": "",
+  "tjireh": ""
+};
+
+document.querySelectorAll("[data-selected-instagram]").forEach(link => {
+  const projectId = link.dataset.selectedInstagram;
+  const url = selectedInstagramLinks[projectId];
+
+  if (url) {
+    link.href = url;
+    link.hidden = false;
+  } else {
+    link.hidden = true;
+  }
+});
+
+
+/* =========================================================
+   BRANDS & PROJECTS — GALLERY CONTENT
+   Each video has its own title, description and Instagram URL.
+   Empty Instagram URLs are intentionally hidden.
+   ========================================================= */
+
+const brandGalleries = {
+
+  "arcos-dorados": {
+    name: "Arcos Dorados",
+    category: "BRAND / COMMERCIAL",
+    description: "Selected audiovisual work associated with Arcos Dorados.",
+    projects: []
+  },
+
+  "tigo": {
+    name: "Tigo",
+    category: "DIGITAL CAMPAIGNS",
+    description: "Commercial and digital campaign content created for Tigo.",
+    projects: [
+      {
+        title: "Holy Week Campaign",
+        description: "Seasonal digital campaign content.",
+        instagram: ""
+      },
+      {
+        title: "Christmas with Tigo",
+        description: "Seasonal audiovisual content for digital communication.",
+        instagram: ""
+      }
+    ]
+  },
+
+  "once-once": {
+    name: "Once Once",
+    category: "BRAND ACTIVATIONS",
+    description: "Promotional audiovisual content and brand activations.",
+    projects: [
+      {
+        title: "San Ignacio Mall Activation",
+        description: "Promotional video content created around a brand activation.",
+        instagram: ""
+      }
+    ]
+  },
+
+  "toyota": {
+    name: "Toyota",
+    category: "COMMERCIAL / BRAND",
+    description: "Selected audiovisual work associated with Toyota.",
+    projects: []
+  },
+
+  "gsocials": {
+    name: "Gsocials",
+    category: "DIGITAL CONTENT",
+    description: "Audiovisual content developed for digital communication and social media.",
+    projects: []
+  },
+
+  "gohner": {
+    name: "Gohner Venezuela",
+    category: "BRANDED CONTENT",
+    description: "Selected branded audiovisual content.",
+    projects: [
+      {
+        title: "Project 01",
+        description: "Video project — visual assets and details to be added.",
+        instagram: ""
+      },
+      {
+        title: "Project 02",
+        description: "Video project — visual assets and details to be added.",
+        instagram: ""
+      },
+      {
+        title: "Project 03",
+        description: "Video project — visual assets and details to be added.",
+        instagram: ""
+      }
+    ]
+  },
+
+  "borifor": {
+    name: "Borifor",
+    category: "BRANDED CONTENT",
+    description: "A selection of twelve audiovisual projects created for Borifor.",
+    projects: Array.from({ length: 12 }, (_, index) => ({
+      title: `Project ${String(index + 1).padStart(2, "0")}`,
+      description: "Video project — visual assets and details to be added.",
+      instagram: ""
+    }))
+  },
+
+  "procarton": {
+    name: "Procarton",
+    category: "COMMERCIAL CONTENT",
+    description: "Selected commercial audiovisual content.",
+    projects: [
+      {
+        title: "Project 01",
+        description: "Video project — visual assets and details to be added.",
+        instagram: ""
+      }
+    ]
+  },
+
+  "panales-mimos": {
+    name: "Pañales Mimos",
+    category: "BRANDED CONTENT",
+    description: "Selected branded audiovisual content.",
+    projects: [
+      {
+        title: "Project 01",
+        description: "Video project — visual assets and details to be added.",
+        instagram: ""
+      },
+      {
+        title: "Project 02",
+        description: "Video project — visual assets and details to be added.",
+        instagram: ""
+      },
+      {
+        title: "Project 03",
+        description: "Video project — visual assets and details to be added.",
+        instagram: ""
+      }
+    ]
+  },
+
+  "casa-ronald": {
+    name: "Casa Ronald",
+    category: "SOCIAL PROJECT",
+    description: "An audiovisual project created in connection with Casa Ronald.",
+    projects: [
+      {
+        title: "Casa Ronald",
+        description: "Audiovisual project.",
+        video: "meZd-veCE-I",
+        instagram: ""
+      }
+    ]
+  }
+
+};
+
+
+/* =========================================================
+   BRAND GALLERY — RENDERING
+   ========================================================= */
+
+const galleryDialog = document.querySelector("#gallery-dialog");
+const galleryTitle = document.querySelector("#gallery-title");
+const galleryCategory = document.querySelector("#gallery-category");
+const galleryDescription = document.querySelector("#gallery-description");
+const galleryGrid = document.querySelector("#gallery-grid");
+
+function createGalleryProject(project) {
+  const article = document.createElement("article");
+  article.className = "gallery-project";
+
+  const media = document.createElement("div");
+  media.className = "gallery-project-media";
+
+  if (project.video) {
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(project.video)}`;
+    iframe.title = project.title;
+    iframe.loading = "lazy";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    media.appendChild(iframe);
+  } else {
+    media.textContent = "VIDEO / IMAGE PLACEHOLDER";
+  }
+
+  const title = document.createElement("h3");
+  title.textContent = project.title;
+
+  const description = document.createElement("p");
+  description.textContent = project.description || "";
+
+  article.append(media, title, description);
+
+  if (project.instagram) {
+    const instagramLink = document.createElement("a");
+    instagramLink.className = "instagram-link";
+    instagramLink.href = project.instagram;
+    instagramLink.target = "_blank";
+    instagramLink.rel = "noopener noreferrer";
+    instagramLink.textContent = "VIEW ON INSTAGRAM ↗";
+    article.appendChild(instagramLink);
+  }
+
+  return article;
+}
+
+function openBrandGallery(brandId) {
+  const brand = brandGalleries[brandId];
+
+  if (!brand || !galleryDialog || !galleryGrid) return;
+
+  galleryTitle.textContent = brand.name;
+  galleryCategory.textContent = brand.category;
+  galleryDescription.textContent = brand.description;
+  galleryGrid.replaceChildren();
+
+  if (brand.projects.length) {
+    brand.projects.forEach(project => {
+      galleryGrid.appendChild(createGalleryProject(project));
+    });
+  } else {
+    const emptyMessage = document.createElement("p");
+    emptyMessage.className = "gallery-empty";
+    emptyMessage.textContent = "Projects for this client will be added soon.";
+    galleryGrid.appendChild(emptyMessage);
+  }
+
+  galleryDialog.showModal();
+}
+
+
+/* =========================================================
+   BRAND CARDS — CLICK EVENTS
+   ========================================================= */
+
+document.querySelectorAll("[data-brand]").forEach(button => {
+  button.addEventListener("click", () => {
+    openBrandGallery(button.dataset.brand);
+  });
+});
+
+
+/* =========================================================
+   GALLERY DIALOG — CLOSE BEHAVIOR
+   ========================================================= */
+
+document.querySelector(".gallery-close")?.addEventListener("click", () => {
+  galleryDialog?.close();
+});
+
+galleryDialog?.addEventListener("click", event => {
+  if (event.target === galleryDialog) {
+    galleryDialog.close();
+  }
 });
