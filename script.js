@@ -35,25 +35,25 @@ const projects = {
   },
 
   "navidad-tigo": {
-    category: "ADVERTISING · SEASONAL CAMPAIGN",
+    category: "ADVERTISING · SEASONAL DYNAMICS",
     title: "Christmas with Tigo",
     description: "Seasonal audiovisual content developed for Tigo's Christmas campaign and digital communication. The selected project results recorded 441K views.",
     role: "Audiovisual content creation for a seasonal campaign."
   },
 
-  "gaitas": {
-    category: "DIGITAL CONTENT · BRAND ACTIVATION",
-    title: "San Ignacio Gaitas Activations",
-    description: "Promotional audiovisual content connected to the San Ignacio Gaitas activations. The selected project results recorded 175K views.",
-    role: "Promotional audiovisual content creation."
-  },
+ "gaitas": {
+  category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
+  title: "San Ignacio Gaitas Social Media Dynamics",
+  description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
+  role: "Audiovisual content creation for social media."
+},
 
   "once-once": {
-    category: "DIGITAL ADVERTISING · BRAND ACTIVATION",
-    title: "Once Once San Ignacio Mall Activation",
-    description: "Promotional video content created around a Once Once activation at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
-    role: "Audiovisual content creation for a brand activation."
-  },
+  category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
+  title: "Once Once Social Media Dynamics",
+  description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
+  role: "Audiovisual content creation for social media."
+},
 
   "panque": {
     category: "COMMERCIAL CONTENT",
@@ -168,18 +168,18 @@ const brandGalleries = {
     ]
   },
 
-  "once-once": {
-    name: "Once Once",
-    category: "BRAND ACTIVATIONS",
-    description: "Promotional audiovisual content and brand activations.",
-    projects: [
-      {
-        title: "San Ignacio Mall Activation",
-        description: "Promotional video content created around a brand activation.",
-        instagram: ""
-      }
-    ]
-  },
+ "once-once": {
+  name: "Once Once",
+  category: "SOCIAL MEDIA DYNAMICS",
+  description: "Audiovisual content created for social media dynamics by Once Once.",
+  projects: [
+    {
+      title: "Once Once Social Media Dynamics",
+      description: "Promotional video content created for a social media dynamic at San Ignacio Shopping Mall.",
+      instagram: ""
+    }
+  ]
+},
 
   "toyota": {
     name: "Toyota",
@@ -380,4 +380,14 @@ galleryDialog?.addEventListener("click", event => {
   if (event.target === galleryDialog) {
     galleryDialog.close();
   }
+});
+
+/* =========================================================
+   STOP VIDEOS WHEN GALLERY CLOSES
+   ========================================================= */
+
+galleryDialog?.addEventListener("close", () => {
+  galleryGrid?.querySelectorAll("iframe").forEach(iframe => {
+    iframe.src = "about:blank";
+  });
 });
