@@ -230,8 +230,8 @@ const brandGalleries = {
       {
         title: "Dia de la juventud",
         description: "Audiovisual project. Views: 2274. Likes: 125. Position: Filmmaker and Editor",
-        video: "QJTBHXVN1UU",
-        instagram: "https://www.instagram.com/reel/DQnCcmnCT4o/",
+        video: "uS4_jy2dTAY",
+        instagram: "https://www.instagram.com/reels/DUqkb72Efk9/",
         orientation: "vertical"
       },
       {
@@ -359,9 +359,10 @@ const brandGalleries = {
     description: "Selected commercial audiovisual content.",
     projects: [
       {
-        title: "Project 01",
-        description: "Video project — visual assets and details to be added.",
-        instagram: "",
+        title: "¿Sabes cómo se produce una caja de carton?",
+        description: "Audiovisual project. Views: 2930. Likes: 61. Position: Editor",
+        video: "nt95LjF7Yng",
+        instagram: "https://www.instagram.com/procartonvzla/reel/DSLhK94khe_/",
         orientation: "vertical"
       }
     ]
