@@ -88,8 +88,8 @@ const projects = {
     title: "T-Jireh School",
     description: "A cinema-theatre production for T-Jireh School in Caracas, combining stage performance with a cinematographic visual approach.",
     role: "Camera operator and Director of Photography.",
-    video: "",
-    orientation: "vertical"
+    video: "4B6_1E0th7A",
+    orientation: "horizontal"
   }
 };
 
@@ -230,12 +230,14 @@ const brandGalleries = {
       {
         title: "Holy Week Campaign",
         description: "Seasonal digital campaign content.",
+        video: "azEucsY5uMg",
         instagram: "",
-        orientation: "vertical"
+        orientation: "horizontal"
       },
       {
         title: "Christmas with Tigo",
         description: "Seasonal audiovisual content for digital communication.",
+        video: "meZd-veCE-I",
         instagram: "",
         orientation: "vertical"
       }
