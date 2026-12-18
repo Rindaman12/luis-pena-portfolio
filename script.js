@@ -271,17 +271,17 @@ const brandGalleries = {
     description: "Commercial and digital campaign content created for Tigo.",
     projects: [
       {
-        title: "Holy Week Campaign",
-        description: "Seasonal digital campaign content.",
-        video: "azEucsY5uMg",
-        instagram: "",
-        orientation: "horizontal"
+        title: "Dinamica Holy Week Tigo",
+        description: "Audiovisual project. Views: 581K. Likes: 8901. Position: Filmmaker and Editor",
+        video: "B3s9Q4wlHuY",
+        instagram: "https://www.tiktok.com/@tigovenezuela/video/7625031598743883029",
+        orientation: "vertical"
       },
       {
-        title: "Christmas with Tigo",
-        description: "Seasonal audiovisual content for digital communication.",
-        video: "meZd-veCE-I",
-        instagram: "",
+        title: "Dinamica Holy Week Tigo",
+        description: "Audiovisual project. Views: 441K. Likes: 61. Position: Editor",
+        video: "L9zdsgeC3lo",
+        instagram: "https://www.instagram.com/reel/DSpufETERTy/",
         orientation: "vertical"
       }
     ]
