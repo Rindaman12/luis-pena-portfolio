@@ -185,12 +185,12 @@ dialog?.addEventListener("click", event => {
    ========================================================= */
 
 const selectedInstagramLinks = {
-  "tigo-semana-santa": "",
-  "navidad-tigo": "",
-  "gaitas": "",
-  "once-once": "",
-  "panque": "",
-  "2100": "",
+  "tigo-semana-santa": "https://www.tiktok.com/@tigovenezuela/video/7625031598743883029",
+  "navidad-tigo": "https://www.instagram.com/reel/DSpufETERTy/",
+  "gaitas": "https://www.instagram.com/onceonceven/reel/DRajMoNDvB7/",
+  "once-once": "https://www.instagram.com/onceonceven/reel/DTYvazAjvPN/",
+  "panque": "https://youtube.com/watch?v=3dccTrIYEg8",
+  "2100": "https://www.instagram.com/p/DencoxjxC6s/",
   "tjireh": ""
 };
 
