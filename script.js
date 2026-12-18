@@ -34,7 +34,7 @@ const projects = {
     title: "Tigo Holy Week Campaign",
     description: "A seasonal digital campaign supported by audiovisual content for social platforms. The selected campaign results recorded 580.9K views.",
     role: "Audiovisual content creation for a digital campaign.",
-    video: "",
+    video: "B3s9Q4wlHuY",
     orientation: "vertical"
   },
 
@@ -43,7 +43,7 @@ const projects = {
     title: "Christmas with Tigo",
     description: "Seasonal audiovisual content developed for Tigo's Christmas campaign and digital communication. The selected project results recorded 441K views.",
     role: "Audiovisual content creation for a seasonal campaign.",
-    video: "",
+    video: "L9zdsgeC3lo",
     orientation: "vertical"
   },
 
@@ -52,7 +52,7 @@ const projects = {
     title: "San Ignacio Gaitas Social Media Dynamics",
     description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
     role: "Audiovisual content creation for social media.",
-    video: "",
+    video: "5G8jw9RwEwM",
     orientation: "vertical"
   },
 
@@ -61,7 +61,7 @@ const projects = {
     title: "Once Once Social Media Dynamics",
     description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
     role: "Audiovisual content creation for social media.",
-    video: "",
+    video: "JnoCjuDzI2Q",
     orientation: "vertical"
   },
 
@@ -70,7 +70,7 @@ const projects = {
     title: "Provocación Panque",
     description: "A commercial audiovisual piece developed for brand communication. The selected project results recorded 86.4K views.",
     role: "Commercial audiovisual content creation.",
-    video: "",
+    video: "3dccTrIYEg8",
     orientation: "vertical"
   },
 
@@ -79,7 +79,7 @@ const projects = {
     title: "2100 — Efecto Pigmalión Producciones",
     description: "A dystopian vertical series developed as an audiovisual narrative project, with a related theatrical stage production.",
     role: "Director of Photography, video editor and screenwriter for the series; assistant theatre director for the stage production.",
-    video: "",
+    video: "tXLO0AafVKA",
     orientation: "vertical"
   },
 
