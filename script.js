@@ -33,49 +33,63 @@ const projects = {
     category: "ADVERTISING · DIGITAL CAMPAIGN",
     title: "Tigo Holy Week Campaign",
     description: "A seasonal digital campaign supported by audiovisual content for social platforms. The selected campaign results recorded 580.9K views.",
-    role: "Audiovisual content creation for a digital campaign."
+    role: "Audiovisual content creation for a digital campaign.",
+    video: "",
+    orientation: "vertical"
   },
 
   "navidad-tigo": {
     category: "ADVERTISING · SEASONAL CAMPAIGN",
     title: "Christmas with Tigo",
     description: "Seasonal audiovisual content developed for Tigo's Christmas campaign and digital communication. The selected project results recorded 441K views.",
-    role: "Audiovisual content creation for a seasonal campaign."
+    role: "Audiovisual content creation for a seasonal campaign.",
+    video: "",
+    orientation: "vertical"
   },
 
   "gaitas": {
     category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
     title: "San Ignacio Gaitas Social Media Dynamics",
     description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
-    role: "Audiovisual content creation for social media."
+    role: "Audiovisual content creation for social media.",
+    video: "",
+    orientation: "vertical"
   },
 
   "once-once": {
     category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
     title: "Once Once Social Media Dynamics",
     description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
-    role: "Audiovisual content creation for social media."
+    role: "Audiovisual content creation for social media.",
+    video: "",
+    orientation: "vertical"
   },
 
   "panque": {
     category: "COMMERCIAL CONTENT",
     title: "Provocación Panque",
     description: "A commercial audiovisual piece developed for brand communication. The selected project results recorded 86.4K views.",
-    role: "Commercial audiovisual content creation."
+    role: "Commercial audiovisual content creation.",
+    video: "",
+    orientation: "vertical"
   },
 
   "2100": {
     category: "VERTICAL SERIES · DYSTOPIAN FICTION",
     title: "2100 — Efecto Pigmalión Producciones",
     description: "A dystopian vertical series developed as an audiovisual narrative project, with a related theatrical stage production.",
-    role: "Director of Photography, video editor and screenwriter for the series; assistant theatre director for the stage production."
+    role: "Director of Photography, video editor and screenwriter for the series; assistant theatre director for the stage production.",
+    video: "",
+    orientation: "vertical"
   },
 
   "tjireh": {
     category: "CINEMA & THEATRE · CARACAS",
     title: "T-Jireh School",
     description: "A cinema-theatre production for T-Jireh School in Caracas, combining stage performance with a cinematographic visual approach.",
-    role: "Camera operator and Director of Photography."
+    role: "Camera operator and Director of Photography.",
+    video: "",
+    orientation: "vertical"
   }
 };
 
@@ -89,6 +103,32 @@ const dialogCategory = document.querySelector("#dialog-category");
 const dialogTitle = document.querySelector("#dialog-title");
 const dialogDescription = document.querySelector("#dialog-description");
 const dialogRole = document.querySelector("#dialog-role");
+const dialogMedia = document.querySelector("#dialog-media");
+
+function renderProjectVideo(container, project, title) {
+  if (!container) return;
+
+  container.replaceChildren();
+
+  // Vertical is the default orientation.
+  const orientation =
+    project.orientation === "horizontal" ? "horizontal" : "vertical";
+
+  container.dataset.orientation = orientation;
+  container.hidden = !project.video;
+
+  if (!project.video) return;
+
+  const iframe = document.createElement("iframe");
+
+  iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(project.video)}?enablejsapi=1`;
+  iframe.title = title || project.title || "Project video";
+  iframe.loading = "lazy";
+  iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  iframe.allowFullscreen = true;
+
+  container.appendChild(iframe);
+}
 
 document.querySelectorAll("[data-project]").forEach(button => {
   button.addEventListener("click", () => {
@@ -112,12 +152,23 @@ document.querySelectorAll("[data-project]").forEach(button => {
       dialogRole.textContent = project.role;
     }
 
+    renderProjectVideo(dialogMedia, project, project.title);
+
     dialog.showModal();
   });
 });
 
-document.querySelector(".dialog-close")?.addEventListener("click", () => {
+document.querySelector("#project-dialog .dialog-close")?.addEventListener("click", () => {
   dialog?.close();
+});
+
+dialog?.addEventListener("close", () => {
+  dialogMedia?.querySelectorAll("iframe").forEach(iframe => iframe.remove());
+
+  if (dialogMedia) {
+    dialogMedia.replaceChildren();
+    dialogMedia.hidden = true;
+  }
 });
 
 dialog?.addEventListener("click", event => {
@@ -179,12 +230,14 @@ const brandGalleries = {
       {
         title: "Holy Week Campaign",
         description: "Seasonal digital campaign content.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       },
       {
         title: "Christmas with Tigo",
         description: "Seasonal audiovisual content for digital communication.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       }
     ]
   },
@@ -197,7 +250,8 @@ const brandGalleries = {
       {
         title: "Once Once Social Media Dynamics",
         description: "Promotional video content created for a social media dynamic at San Ignacio Shopping Mall.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       }
     ]
   },
@@ -224,17 +278,20 @@ const brandGalleries = {
       {
         title: "Project 01",
         description: "Video project — visual assets and details to be added.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       },
       {
         title: "Project 02",
         description: "Video project — visual assets and details to be added.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       },
       {
         title: "Project 03",
         description: "Video project — visual assets and details to be added.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       }
     ]
   },
@@ -246,7 +303,8 @@ const brandGalleries = {
     projects: Array.from({ length: 12 }, (_, index) => ({
       title: `Project ${String(index + 1).padStart(2, "0")}`,
       description: "Video project — visual assets and details to be added.",
-      instagram: ""
+      instagram: "",
+      orientation: "vertical"
     }))
   },
 
@@ -258,7 +316,8 @@ const brandGalleries = {
       {
         title: "Project 01",
         description: "Video project — visual assets and details to be added.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       }
     ]
   },
@@ -271,17 +330,20 @@ const brandGalleries = {
       {
         title: "Project 01",
         description: "Video project — visual assets and details to be added.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       },
       {
         title: "Project 02",
         description: "Video project — visual assets and details to be added.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       },
       {
         title: "Project 03",
         description: "Video project — visual assets and details to be added.",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       }
     ]
   },
@@ -295,7 +357,8 @@ const brandGalleries = {
         title: "Casa Ronald",
         description: "Audiovisual project.",
         video: "meZd-veCE-I",
-        instagram: ""
+        instagram: "",
+        orientation: "vertical"
       }
     ]
   }
@@ -349,6 +412,13 @@ function createGalleryProject(project) {
 
   const media = document.createElement("div");
   media.className = "gallery-project-media";
+
+  // Vertical is the default orientation.
+  const orientation =
+    project.orientation === "horizontal" ? "horizontal" : "vertical";
+
+  article.dataset.orientation = orientation;
+  media.dataset.orientation = orientation;
 
   if (project.video) {
     const iframe = document.createElement("iframe");
