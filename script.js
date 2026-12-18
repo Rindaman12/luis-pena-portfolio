@@ -219,7 +219,50 @@ const brandGalleries = {
     name: "Arcos Dorados",
     category: "BRAND / COMMERCIAL",
     description: "Selected audiovisual work associated with Arcos Dorados.",
-    projects: []
+       projects: [
+      {
+        title: "Impostor Arcos Dorados",
+        description: "Audiovisual project. Views: 2764. Likes: 74. Position: Editor",
+        video: "ZnnoOAow9cY",
+        instagram: "https://www.instagram.com/reel/DXDPjPWkUbg/",
+        orientation: "vertical"
+      },
+      {
+        title: "Dia de la juventud",
+        description: "Audiovisual project. Views: 2274. Likes: 125. Position: Filmmaker and Editor",
+        video: "QJTBHXVN1UU",
+        instagram: "https://www.instagram.com/reel/DQnCcmnCT4o/",
+        orientation: "vertical"
+      },
+      {
+        title: "MCampus Comunidad",
+        description: "Audiovisual project. Views: 2103. Likes: 74. Position: Editor",
+        video: "4p87DtpqC8Q",
+        instagram: "https://www.instagram.com/cooltura_ve/reel/DUg6bUoCdc8/",
+        orientation: "vertical"
+      },
+      {
+        title: "Consejos 2026",
+        description: "Audiovisual project. Views: 2523. Likes: 88. Position: Filmmaker and Editor",
+        video: "so7Tf9u1n1s",
+        instagram: "https://www.instagram.com/cooltura_ve/reel/DTv6c-NCbY5/",
+        orientation: "vertical"
+      },
+      {
+        title: "Ping Pong Puertas Abiertas",
+        description: "Audiovisual project. Views: 3816. Likes: 215. Position: Filmmaker and Editor",
+        video: "A4BjIBzjLsY",
+        instagram: "https://www.instagram.com/cooltura_ve/reel/DPcXt2OCfN4/",
+        orientation: "vertical"
+      },
+      {
+        title: "Cooltura Conexión Emocional",
+        description: "Audiovisual project. Views: 3605. Likes: 173. Position: Editor",
+        video: "sZh34seZdJc",
+        instagram: "https://www.instagram.com/cooltura_ve/reel/DNrKQuu0LZt/",
+        orientation: "vertical"
+      }
+    ]
   },
 
   "tigo": {
@@ -364,7 +407,7 @@ const brandGalleries = {
       },
       {
         title: "Bienvenidos a Casa Ronald",
-        description: "Audiovisual project.Views: 8531. Likes: 522. Position: Editor",
+        description: "Audiovisual project. Views: 8531. Likes: 522. Position: Editor",
         video: "QJTBHXVN1UU",
         instagram: "https://www.instagram.com/reel/DQnCcmnCT4o/",
         orientation: "vertical"
