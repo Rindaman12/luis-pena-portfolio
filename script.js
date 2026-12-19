@@ -94,9 +94,9 @@ const projects = {
     title: "T-Jireh School",
     description: "A cinema-theatre production for T-Jireh School in Caracas, combining stage performance with a cinematographic visual approach.",
     role: "Camera operator and Director of Photography.",
-    video: "4B6_1E0th7A",
-    instagramEmbed: "",
-    orientation: "horizontal"
+    video: "",
+    instagramEmbed: "https://www.instagram.com/reel/DTvkIwVkm9H/?hl=es",
+    orientation: "vertical"
   }
 };
 
@@ -507,6 +507,14 @@ const brandGalleries = {
         video: "QJTBHXVN1UU",
         instagram: "https://www.instagram.com/reel/DQnCcmnCT4o/",
         instagramEmbed: "",
+        orientation: "vertical"
+      },
+      {
+        title: "Visita A La Casa Ronald",
+        description: "Audiovisual project. Views: 3540. Likes: 191. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DQnCcmnCT4o/",
+        instagramEmbed: "https://www.instagram.com/reels/DRLGdpCCYAB/",
         orientation: "vertical"
       }
     ]
