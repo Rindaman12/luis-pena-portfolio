@@ -493,12 +493,12 @@ const brandGalleries = {
     category: "SOCIAL PROJECT",
     description: "Audiovisuals projects created in connection with Casa Ronald.",
     projects: [
-      {
+       {
         title: "La Casa Ronald",
         description: "Audiovisual project. Views: 22.2K. Likes: 401. Position: Filmmaker and Editor",
         video: "",
-        instagram: "https://www.instagram.com/cooltura_ve/reel/DQ7p9bSicKf/?hl=es",
-        instagramEmbed: "https://www.instagram.com/cooltura_ve/reel/DQ7p9bSicKf/?hl=es",
+        instagram: "https://www.instagram.com/cooltura_ve/reel/DQ7p9bSicKf/",
+        instagramEmbed: "https://www.instagram.com/cooltura_ve/reel/DQ7p9bSicKf/",
         orientation: "vertical"
       },
       {
