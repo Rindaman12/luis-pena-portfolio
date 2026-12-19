@@ -35,6 +35,7 @@ const projects = {
     description: "A seasonal digital campaign supported by audiovisual content for social platforms. The selected campaign results recorded 580.9K views.",
     role: "Audiovisual content creation for a digital campaign.",
     video: "B3s9Q4wlHuY",
+    instagramEmbed: "",
     orientation: "vertical"
   },
 
@@ -44,6 +45,7 @@ const projects = {
     description: "Seasonal audiovisual content developed for Tigo's Christmas campaign and digital communication. The selected project results recorded 441K views.",
     role: "Audiovisual content creation for a seasonal campaign.",
     video: "L9zdsgeC3lo",
+    instagramEmbed: "",
     orientation: "vertical"
   },
 
@@ -53,6 +55,7 @@ const projects = {
     description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
     role: "Audiovisual content creation for social media.",
     video: "5G8jw9RwEwM",
+    instagramEmbed: "",
     orientation: "vertical"
   },
 
@@ -62,6 +65,7 @@ const projects = {
     description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
     role: "Audiovisual content creation for social media.",
     video: "JnoCjuDzI2Q",
+    instagramEmbed: "",
     orientation: "vertical"
   },
 
@@ -71,6 +75,7 @@ const projects = {
     description: "A commercial audiovisual piece developed for brand communication. The selected project results recorded 86.4K views.",
     role: "Commercial audiovisual content creation.",
     video: "3dccTrIYEg8",
+    instagramEmbed: "",
     orientation: "vertical"
   },
 
@@ -80,6 +85,7 @@ const projects = {
     description: "A dystopian vertical series developed as an audiovisual narrative project, with a related theatrical stage production.",
     role: "Director of Photography, video editor and screenwriter for the series; assistant theatre director for the stage production.",
     video: "tXLO0AafVKA",
+    instagramEmbed: "",
     orientation: "vertical"
   },
 
@@ -89,9 +95,90 @@ const projects = {
     description: "A cinema-theatre production for T-Jireh School in Caracas, combining stage performance with a cinematographic visual approach.",
     role: "Camera operator and Director of Photography.",
     video: "4B6_1E0th7A",
+    instagramEmbed: "",
     orientation: "horizontal"
   }
 };
+
+
+/* =========================================================
+   SHARED VIDEO PLAYER — INSTAGRAM & YOUTUBE
+   ========================================================= */
+
+// Converts a regular Instagram publication URL into an embed URL.
+// Supported formats: /reel/, /p/ and /tv/.
+
+function getInstagramEmbedUrl(value) {
+  if (!value || typeof value !== "string") return "";
+
+  try {
+    const url = new URL(value.trim());
+
+    if (
+      url.hostname !== "instagram.com" &&
+      url.hostname !== "www.instagram.com"
+    ) {
+      return "";
+    }
+
+    const segments = url.pathname.split("/").filter(Boolean);
+
+    // Accept an already prepared embed URL.
+    if (segments[segments.length - 1] === "embed") {
+      return `https://www.instagram.com/${segments.join("/")}/`;
+    }
+
+    const contentType = segments[0];
+    const shortcode = segments[1];
+
+    if (!["reel", "p", "tv"].includes(contentType) || !shortcode) {
+      return "";
+    }
+
+    return `https://www.instagram.com/${contentType}/${encodeURIComponent(shortcode)}/embed/`;
+
+  } catch (error) {
+    return "";
+  }
+}
+
+
+// Instagram has priority when instagramEmbed is filled.
+// Otherwise, the player uses the YouTube video ID.
+
+function createProjectPlayer(project, title) {
+  const instagramUrl = getInstagramEmbedUrl(project.instagramEmbed);
+
+  if (instagramUrl) {
+    const iframe = document.createElement("iframe");
+
+    iframe.src = instagramUrl;
+    iframe.title = title || project.title || "Instagram video";
+    iframe.loading = "lazy";
+    iframe.allow = "autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    iframe.className = "instagram-embed-frame";
+    iframe.dataset.player = "instagram";
+
+    return iframe;
+  }
+
+  if (project.video) {
+    const iframe = document.createElement("iframe");
+
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(project.video)}?enablejsapi=1`;
+    iframe.title = title || project.title || "Project video";
+    iframe.loading = "lazy";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    iframe.dataset.player = "youtube";
+
+    return iframe;
+  }
+
+  return null;
+}
 
 
 /* =========================================================
@@ -115,19 +202,13 @@ function renderProjectVideo(container, project, title) {
     project.orientation === "horizontal" ? "horizontal" : "vertical";
 
   container.dataset.orientation = orientation;
-  container.hidden = !project.video;
 
-  if (!project.video) return;
+  const player = createProjectPlayer(project, title);
+  container.hidden = !player;
 
-  const iframe = document.createElement("iframe");
-
-  iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(project.video)}?enablejsapi=1`;
-  iframe.title = title || project.title || "Project video";
-  iframe.loading = "lazy";
-  iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-  iframe.allowFullscreen = true;
-
-  container.appendChild(iframe);
+  if (player) {
+    container.appendChild(player);
+  }
 }
 
 document.querySelectorAll("[data-project]").forEach(button => {
@@ -180,8 +261,6 @@ dialog?.addEventListener("click", event => {
 
 /* =========================================================
    INSTAGRAM LINKS — SELECTED WORK
-   Add the original Instagram publication URL for each video.
-   Leave empty to keep the link hidden.
    ========================================================= */
 
 const selectedInstagramLinks = {
@@ -209,8 +288,6 @@ document.querySelectorAll("[data-selected-instagram]").forEach(link => {
 
 /* =========================================================
    BRANDS & PROJECTS — GALLERY CONTENT
-   Each video has its own title, description and Instagram URL.
-   Empty Instagram URLs are intentionally hidden.
    ========================================================= */
 
 const brandGalleries = {
@@ -219,12 +296,13 @@ const brandGalleries = {
     name: "Arcos Dorados",
     category: "BRAND / COMMERCIAL",
     description: "Selected audiovisual work associated with Arcos Dorados.",
-       projects: [
+    projects: [
       {
         title: "Impostor Arcos Dorados",
         description: "Audiovisual project. Views: 2764. Likes: 74. Position: Editor",
         video: "ZnnoOAow9cY",
         instagram: "https://www.instagram.com/reel/DXDPjPWkUbg/",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
@@ -232,6 +310,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 2274. Likes: 125. Position: Filmmaker and Editor",
         video: "uS4_jy2dTAY",
         instagram: "https://www.instagram.com/reels/DUqkb72Efk9/",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
@@ -239,6 +318,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 2103. Likes: 74. Position: Editor",
         video: "4p87DtpqC8Q",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DUg6bUoCdc8/",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
@@ -246,6 +326,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 2523. Likes: 88. Position: Filmmaker and Editor",
         video: "so7Tf9u1n1s",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DTv6c-NCbY5/",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
@@ -253,6 +334,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 3816. Likes: 215. Position: Filmmaker and Editor",
         video: "A4BjIBzjLsY",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DPcXt2OCfN4/",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
@@ -260,6 +342,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 3605. Likes: 173. Position: Editor",
         video: "sZh34seZdJc",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DNrKQuu0LZt/",
+        instagramEmbed: "",
         orientation: "vertical"
       }
     ]
@@ -275,6 +358,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 581K. Likes: 8901. Position: Filmmaker and Editor",
         video: "B3s9Q4wlHuY",
         instagram: "https://www.tiktok.com/@tigovenezuela/video/7625031598743883029",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
@@ -282,6 +366,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 441K. Likes: 61. Position: Editor",
         video: "L9zdsgeC3lo",
         instagram: "https://www.instagram.com/reel/DSpufETERTy/",
+        instagramEmbed: "",
         orientation: "vertical"
       }
     ]
@@ -296,6 +381,7 @@ const brandGalleries = {
         title: "Once Once Social Media Dynamics",
         description: "Promotional video content created for a social media dynamic at San Ignacio Shopping Mall.",
         instagram: "",
+        instagramEmbed: "",
         orientation: "vertical"
       }
     ]
@@ -324,18 +410,21 @@ const brandGalleries = {
         title: "Project 01",
         description: "Video project — visual assets and details to be added.",
         instagram: "",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
         title: "Project 02",
         description: "Video project — visual assets and details to be added.",
         instagram: "",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
         title: "Project 03",
         description: "Video project — visual assets and details to be added.",
         instagram: "",
+        instagramEmbed: "",
         orientation: "vertical"
       }
     ]
@@ -349,6 +438,7 @@ const brandGalleries = {
       title: `Project ${String(index + 1).padStart(2, "0")}`,
       description: "Video project — visual assets and details to be added.",
       instagram: "",
+      instagramEmbed: "",
       orientation: "vertical"
     }))
   },
@@ -363,6 +453,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 2930. Likes: 61. Position: Editor",
         video: "nt95LjF7Yng",
         instagram: "https://www.instagram.com/procartonvzla/reel/DSLhK94khe_/",
+        instagramEmbed: "",
         orientation: "vertical"
       }
     ]
@@ -377,18 +468,21 @@ const brandGalleries = {
         title: "Project 01",
         description: "Video project — visual assets and details to be added.",
         instagram: "",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
         title: "Project 02",
         description: "Video project — visual assets and details to be added.",
         instagram: "",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
         title: "Project 03",
         description: "Video project — visual assets and details to be added.",
         instagram: "",
+        instagramEmbed: "",
         orientation: "vertical"
       }
     ]
@@ -404,6 +498,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 22.2K. Likes: 401. Position: Filmmaker and Editor",
         video: "meZd-veCE-I",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DQ7p9bSicKf/",
+        instagramEmbed: "",
         orientation: "vertical"
       },
       {
@@ -411,6 +506,7 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 8531. Likes: 522. Position: Editor",
         video: "QJTBHXVN1UU",
         instagram: "https://www.instagram.com/reel/DQnCcmnCT4o/",
+        instagramEmbed: "",
         orientation: "vertical"
       }
     ]
@@ -437,17 +533,21 @@ const galleryGrid = document.querySelector("#gallery-grid");
 
 function stopGalleryVideos() {
   galleryGrid?.querySelectorAll("iframe").forEach(iframe => {
-    try {
-      iframe.contentWindow?.postMessage(
-        JSON.stringify({
-          event: "command",
-          func: "stopVideo",
-          args: []
-        }),
-        "*"
-      );
-    } catch (error) {
-      // The iframe may already be unavailable.
+    // YouTube supports the stopVideo command. Instagram is stopped by
+    // removing its embedded iframe from the document.
+    if (iframe.dataset.player === "youtube") {
+      try {
+        iframe.contentWindow?.postMessage(
+          JSON.stringify({
+            event: "command",
+            func: "stopVideo",
+            args: []
+          }),
+          "*"
+        );
+      } catch (error) {
+        // The iframe may already be unavailable.
+      }
     }
 
     iframe.remove();
@@ -473,17 +573,10 @@ function createGalleryProject(project) {
   article.dataset.orientation = orientation;
   media.dataset.orientation = orientation;
 
-  if (project.video) {
-    const iframe = document.createElement("iframe");
+  const player = createProjectPlayer(project, project.title);
 
-    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(project.video)}?enablejsapi=1`;
-    iframe.title = project.title;
-    iframe.loading = "lazy";
-
-    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-    iframe.allowFullscreen = true;
-
-    media.appendChild(iframe);
+  if (player) {
+    media.appendChild(player);
   } else {
     media.textContent = "VIDEO / IMAGE PLACEHOLDER";
   }
