@@ -496,25 +496,41 @@ const brandGalleries = {
       {
         title: "La Casa Ronald",
         description: "Audiovisual project. Views: 22.2K. Likes: 401. Position: Filmmaker and Editor",
-        video: "meZd-veCE-I",
-        instagram: "https://www.instagram.com/cooltura_ve/reel/DQ7p9bSicKf/",
-        instagramEmbed: "",
+        video: "",
+        instagram: "https://www.instagram.com/cooltura_ve/reel/DQ7p9bSicKf/?hl=es",
+        instagramEmbed: "https://www.instagram.com/cooltura_ve/reel/DQ7p9bSicKf/?hl=es",
         orientation: "vertical"
       },
       {
         title: "Bienvenidos a Casa Ronald",
         description: "Audiovisual project. Views: 8531. Likes: 522. Position: Editor",
-        video: "QJTBHXVN1UU",
+        video: "",
         instagram: "https://www.instagram.com/reel/DQnCcmnCT4o/",
-        instagramEmbed: "",
+        instagramEmbed: "https://www.instagram.com/reel/DQnCcmnCT4o/",
         orientation: "vertical"
       },
       {
         title: "Visita A La Casa Ronald",
         description: "Audiovisual project. Views: 3540. Likes: 191. Position: Filmmaker & Editor",
         video: "",
-        instagram: "https://www.instagram.com/reel/DTvkIwVkm9H/?hl=es",
-        instagramEmbed: "https://www.instagram.com/reel/DTvkIwVkm9H/?hl=es",
+        instagram: "https://www.instagram.com/reel/DRLGdpCCYAB/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DRLGdpCCYAB/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Madres De La Casa Ronald",
+        description: "Audiovisual project. Views: 3504. Likes: 207. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DRX_QiqiSIa/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DRX_QiqiSIa/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Campaña Casa Ronald",
+        description: "Audiovisual project. Views: 2215. Likes: 95. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DRpJfIfEYl3/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DRpJfIfEYl3/?hl=es",
         orientation: "vertical"
       }
     ]
