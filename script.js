@@ -398,7 +398,57 @@ const brandGalleries = {
     name: "Gsocials",
     category: "DIGITAL CONTENT",
     description: "Audiovisual content developed for digital communication and social media.",
-    projects: []
+    projects: [
+      {
+        title: "Willie Mays",
+        description: "Audiovisual project. Views: 2616. Likes: 122. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DNRWVGUPv4s/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DNRWVGUPv4s/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Promocion Willie Mays",
+        description: "Audiovisual project. Views: 1929. Likes: 110. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DNohe1sPQpa/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DNohe1sPQpa/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dia Del Gamer",
+        description: "Audiovisual project. Views: 2441. Likes: 93. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DN9JIzhj7-L/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DN9JIzhj7-L/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Batman Gsocials",
+        description: "Audiovisual project. Views: 3675. Likes: 181. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DO1HpCnEQWn/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DO1HpCnEQWn/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Se Acabaron Las Excusas",
+        description: "Audiovisual project. Views: 1633. Likes: 62. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DPr4riTD-Oi/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPr4riTD-Oi/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Perros Calientes",
+        description: "Audiovisual project. Views: 3788. Likes: 165. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DO1HpCnEQWn/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DO1HpCnEQWn/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Pasa El Link",
+        description: "Audiovisual project. Views: 39.5K. Likes: 160. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DRAzteKj2TZ/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DRAzteKj2TZ/?hl=es",
+        orientation: "vertical"
+      }
+    ]
   },
 
   "gohner": {
