@@ -437,8 +437,8 @@ const brandGalleries = {
       {
         title: "Perros Calientes",
         description: "Audiovisual project. Views: 3788. Likes: 165. Position: Editor",
-        instagram: "https://www.instagram.com/reel/DO1HpCnEQWn/?hl=es",
-        instagramEmbed: "https://www.instagram.com/reel/DO1HpCnEQWn/?hl=es",
+        instagram: "https://www.instagram.com/reel/DRLK8zEDw0c/",
+        instagramEmbed: "https://www.instagram.com/reel/DRLK8zEDw0c/",
         orientation: "vertical"
       },
       {
@@ -446,6 +446,20 @@ const brandGalleries = {
         description: "Audiovisual project. Views: 39.5K. Likes: 160. Position: Editor",
         instagram: "https://www.instagram.com/reel/DRAzteKj2TZ/?hl=es",
         instagramEmbed: "https://www.instagram.com/reel/DRAzteKj2TZ/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Willie Mays 2",
+        description: "Audiovisual project. Views: 2668. Likes: 97. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DRVaFK6j2qs/",
+        instagramEmbed: "https://www.instagram.com/reel/DRVaFK6j2qs/",
+        orientation: "vertical"
+      },
+      {
+        title: "Asi Resuelves",
+        description: "Audiovisual project. Views: 1586. Likes: 67. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DRsmma5D80y/",
+        instagramEmbed: "https://www.instagram.com/reel/DRsmma5D80y/",
         orientation: "vertical"
       }
     ]
