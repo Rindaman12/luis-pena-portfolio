@@ -513,8 +513,8 @@ const brandGalleries = {
         title: "Visita A La Casa Ronald",
         description: "Audiovisual project. Views: 3540. Likes: 191. Position: Filmmaker & Editor",
         video: "",
-        instagram: "https://www.instagram.com/reel/DQnCcmnCT4o/",
-        instagramEmbed: "https://www.instagram.com/reels/DRLGdpCCYAB/",
+        instagram: "https://www.instagram.com/reel/DTvkIwVkm9H/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DTvkIwVkm9H/?hl=es",
         orientation: "vertical"
       }
     ]
