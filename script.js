@@ -44,8 +44,8 @@ const projects = {
     title: "Christmas with Tigo",
     description: "Seasonal audiovisual content developed for Tigo's Christmas campaign and digital communication. The selected project results recorded 441K views.",
     role: "Audiovisual content creation for a seasonal campaign.",
-    video: "L9zdsgeC3lo",
-    instagramEmbed: "",
+    video: "",
+    instagramEmbed: "https://www.instagram.com/reel/DSpufETERTy/",
     orientation: "vertical"
   },
 
@@ -54,8 +54,8 @@ const projects = {
     title: "San Ignacio Gaitas Social Media Dynamics",
     description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
     role: "Audiovisual content creation for social media.",
-    video: "5G8jw9RwEwM",
-    instagramEmbed: "",
+    video: "",
+    instagramEmbed: "https://www.instagram.com/onceonceven/reel/DRajMoNDvB7/",
     orientation: "vertical"
   },
 
@@ -64,8 +64,8 @@ const projects = {
     title: "Once Once Social Media Dynamics",
     description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
     role: "Audiovisual content creation for social media.",
-    video: "JnoCjuDzI2Q",
-    instagramEmbed: "",
+    video: "",
+    instagramEmbed: "https://www.instagram.com/onceonceven/reel/DTYvazAjvPN/",
     orientation: "vertical"
   },
 
@@ -74,8 +74,8 @@ const projects = {
     title: "Provocación Panque",
     description: "A commercial audiovisual piece developed for brand communication. The selected project results recorded 86.4K views.",
     role: "Commercial audiovisual content creation.",
-    video: "3dccTrIYEg8",
-    instagramEmbed: "",
+    video: "",
+    instagramEmbed: "https://www.instagram.com/reel/DTd_haxjqG7/?hl=es",
     orientation: "vertical"
   },
 
@@ -84,8 +84,8 @@ const projects = {
     title: "2100 — Efecto Pigmalión Producciones",
     description: "A dystopian vertical series developed as an audiovisual narrative project, with a related theatrical stage production.",
     role: "Director of Photography, video editor and screenwriter for the series; assistant theatre director for the stage production.",
-    video: "tXLO0AafVKA",
-    instagramEmbed: "",
+    video: "",
+    instagramEmbed: "https://www.instagram.com/p/DencoxjxC6s/",
     orientation: "vertical"
   },
 
@@ -268,7 +268,7 @@ const selectedInstagramLinks = {
   "navidad-tigo": "https://www.instagram.com/reel/DSpufETERTy/",
   "gaitas": "https://www.instagram.com/onceonceven/reel/DRajMoNDvB7/",
   "once-once": "https://www.instagram.com/onceonceven/reel/DTYvazAjvPN/",
-  "panque": "https://youtube.com/watch?v=3dccTrIYEg8",
+  "panque": "https://www.instagram.com/reel/DTd_haxjqG7/?hl=es",
   "2100": "https://www.instagram.com/p/DencoxjxC6s/",
   "tjireh": ""
 };
@@ -492,8 +492,8 @@ const brandGalleries = {
       {
         title: "Dinamica Once Once CC San Ignacio",
         description: "Audiovisual project. Views: 144K. Likes: 7853. Position: Editor",
-        instagram: "https://www.instagram.comn/reel/DTYvazAjvPN/",
-        instagramEmbed: "https://www.instagram.comn/reel/DTYvazAjvPN/",
+        instagram: "https://www.instagram.com/reel/DTYvazAjvPN/",
+        instagramEmbed: "https://www.instagram.com/reel/DTYvazAjvPN/",
         orientation: "vertical"
       },
       {
