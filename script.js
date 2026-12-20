@@ -55,7 +55,7 @@ const projects = {
     description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
     role: "Audiovisual content creation for social media.",
     video: "",
-    instagramEmbed: "https://www.instagram.com/onceonceven/reel/DRajMoNDvB7/",
+    instagramEmbed: "https://www.instagram.com/reel/DRajMoNDvB7/",
     orientation: "vertical"
   },
 
@@ -65,7 +65,7 @@ const projects = {
     description: "Promotional video content created for a social media dynamic by Once Once at San Ignacio Shopping Mall. The selected project results recorded 144K views.",
     role: "Audiovisual content creation for social media.",
     video: "",
-    instagramEmbed: "https://www.instagram.com/onceonceven/reel/DTYvazAjvPN/",
+    instagramEmbed: "https://www.instagram.com/reel/DTYvazAjvPN/",
     orientation: "vertical"
   },
 
@@ -355,18 +355,58 @@ const brandGalleries = {
     projects: [
       {
         title: "Dinamica Holy Week Tigo",
-        description: "Audiovisual project. Views: 581K. Likes: 8901. Position: Filmmaker and Editor",
+        description: "Audiovisual project. Views: 581K. Likes: 11.2K. Position: Filmmaker and Editor",
         video: "B3s9Q4wlHuY",
         instagram: "https://www.tiktok.com/@tigovenezuela/video/7625031598743883029",
         instagramEmbed: "",
         orientation: "vertical"
       },
       {
-        title: "Dinamica Holy Week Tigo",
-        description: "Audiovisual project. Views: 441K. Likes: 61. Position: Editor",
-        video: "L9zdsgeC3lo",
+        title: "Dinamica Navidad Con Tigo",
+        description: "Audiovisual project. Views: 441K. Likes: 31.2K. Position: Editor",
+        video: "",
         instagram: "https://www.instagram.com/reel/DSpufETERTy/",
-        instagramEmbed: "",
+        instagramEmbed: "https://www.instagram.com/reel/DSpufETERTy/",
+        orientation: "vertical"
+      },
+      {
+        title: "Carnavales Con Tigo",
+        description: "Audiovisual project. Views: 21.7K. Likes: 429. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DU05Rl1iS8c/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DU05Rl1iS8c/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "San Valentin Con Tigo",
+        description: "Audiovisual project. Views: 15.3K. Likes: 356. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DUvsX0xkWZA/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DUvsX0xkWZA/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Cuentanos Que Te Ha Hecho Feliz",
+        description: "Audiovisual project. Views: 5797. Likes: 187. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DWHfcGLp1l3/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWHfcGLp1l3/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Tigo",
+        description: "Audiovisual project. Views: 29.5K. Likes: 781. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DWm9uuFJHyl/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWm9uuFJHyl/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dia De Las Infusiones",
+        description: "Audiovisual project. Views: 29.5K. Likes: 781. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DYnIPnphy9r/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DYnIPnphy9r/?hl=es",
         orientation: "vertical"
       }
     ]
