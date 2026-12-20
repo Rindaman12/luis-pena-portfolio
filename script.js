@@ -300,49 +300,193 @@ const brandGalleries = {
       {
         title: "Impostor Arcos Dorados",
         description: "Audiovisual project. Views: 2764. Likes: 74. Position: Editor",
-        video: "ZnnoOAow9cY",
+        video: "",
         instagram: "https://www.instagram.com/reel/DXDPjPWkUbg/",
-        instagramEmbed: "",
+        instagramEmbed: "https://www.instagram.com/reel/DXDPjPWkUbg/",
         orientation: "vertical"
       },
       {
         title: "Dia de la juventud",
         description: "Audiovisual project. Views: 2274. Likes: 125. Position: Filmmaker and Editor",
-        video: "uS4_jy2dTAY",
-        instagram: "https://www.instagram.com/reels/DUqkb72Efk9/",
-        instagramEmbed: "",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DUqkb72Efk9/",
+        instagramEmbed: "https://www.instagram.com/reel/DUqkb72Efk9/",
         orientation: "vertical"
       },
       {
         title: "MCampus Comunidad",
         description: "Audiovisual project. Views: 2103. Likes: 74. Position: Editor",
-        video: "4p87DtpqC8Q",
+        video: "",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DUg6bUoCdc8/",
-        instagramEmbed: "",
+        instagramEmbed: "https://www.instagram.com/reel/DUg6bUoCdc8/",
         orientation: "vertical"
       },
       {
         title: "Consejos 2026",
         description: "Audiovisual project. Views: 2523. Likes: 88. Position: Filmmaker and Editor",
-        video: "so7Tf9u1n1s",
+        video: "",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DTv6c-NCbY5/",
-        instagramEmbed: "",
+        instagramEmbed: "https://www.instagram.com/reel/DTv6c-NCbY5/",
         orientation: "vertical"
       },
       {
         title: "Ping Pong Puertas Abiertas",
         description: "Audiovisual project. Views: 3816. Likes: 215. Position: Filmmaker and Editor",
-        video: "A4BjIBzjLsY",
+        video: "",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DPcXt2OCfN4/",
-        instagramEmbed: "",
+        instagramEmbed: "https://www.instagram.com/reel/DPcXt2OCfN4/",
         orientation: "vertical"
       },
       {
         title: "Cooltura Conexión Emocional",
         description: "Audiovisual project. Views: 3605. Likes: 173. Position: Editor",
-        video: "sZh34seZdJc",
+        video: "",
         instagram: "https://www.instagram.com/cooltura_ve/reel/DNrKQuu0LZt/",
-        instagramEmbed: "",
+        instagramEmbed: "https://www.instagram.com/reel/DNrKQuu0LZt/",
+        orientation: "vertical"
+      },
+      {
+        title: "Coffee Party Caracas Recap",
+        description: "Audiovisual project. Views: 35.8K. Likes: 450. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DOPUvwpCS7z/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DOPUvwpCS7z/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Mcdonalds 40 años",
+        description: "Audiovisual project. Views: 33,3K. Likes: 715. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DOCRLq6CYgP/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DOCRLq6CYgP/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Selección Venezolana",
+        description: "Audiovisual project. Views: 2940. Likes: 98. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DOZhVQvie1a/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DOZhVQvie1a/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dia Del Chocolate",
+        description: "Audiovisual project. Views: 3351. Likes: 172. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DOkEkCyCdiG/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DOkEkCyCdiG/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Todo Cuenta",
+        description: "Audiovisual project. Views: 3351. Likes: 172. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DPC1DEeiUpm/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPC1DEeiUpm/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dia del fundador 2025",
+        description: "Audiovisual project. Views: 4196. Likes: 187. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DPy_GGIEUT0/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPy_GGIEUT0/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Diccionario del embajador",
+        description: "Audiovisual project. Views: 5302. Likes: 171. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DQAfGMjiZpY/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DQAfGMjiZpY/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "McDonalds Vio En Mi Todo Lo Que Soy: Andrew",
+        description: "Audiovisual project. Views: 17K. Likes: 1066. Position: Filmmaker",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DRczEsGCTA4/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DRczEsGCTA4/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "McDonalds Vio En Mi Todo Lo Que Soy: Luis Lara",
+        description: "Audiovisual project. Views: 5835. Likes: 398. Position: Filmmaker",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DR0BqMdCaVD/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DR0BqMdCaVD/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Que Te Hace Feliz?",
+        description: "Audiovisual project. Views: 2387. Likes: 97. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DSDwF_eksSE/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DSDwF_eksSE/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Tips Para Vispera De Navidad 2025",
+        description: "Audiovisual project. Views: 3509. Likes: 151. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DSiqqMPCWtZ/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DSiqqMPCWtZ/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Propositos Para El 2026",
+        description: "Audiovisual project. Views: 2534. Likes: 70. Position: Filmmaker & Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DS558SyiUJB/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DS558SyiUJB/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Que Hacer En Un Puertas Abiertas",
+        description: "Audiovisual project. Views: 4922. Likes: 211. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DT1FnzRCdo0/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DT1FnzRCdo0/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Como Postularte Para Trabajar Con Nosotros",
+        description: "Audiovisual project. Views: 24.5K. Likes: 857. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DVmWWzzEdsm/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DVmWWzzEdsm/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Copa De Ventas 2026",
+        description: "Audiovisual project. Views: 3712. Likes: 124. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DWJilPQR5ID/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWJilPQR5ID/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "McDonals Vio En Mi Trailer",
+        description: "Audiovisual project. Views: 15,5K. Likes: 378. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DW7e9BEEdOY/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DW7e9BEEdOY/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "McDonals Vio En Mi Rafael Saavedra",
+        description: "Audiovisual project. Views: 59,1K. Likes: 3531. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DXaOd3KEc-6/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DXaOd3KEc-6/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Global Shining Light",
+        description: "Audiovisual project. Views: 4366. Likes: 387. Position: Editor",
+        video: "",
+        instagram: "https://www.instagram.com/reel/DYNuClqh1Vy/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DYNuClqh1Vy/?hl=es",
         orientation: "vertical"
       }
     ]
@@ -403,7 +547,7 @@ const brandGalleries = {
       },
       {
         title: "Dia De Las Infusiones",
-        description: "Audiovisual project. Views: 29.5K. Likes: 781. Position: Filmmaker & Editor",
+        description: "Audiovisual project. Views: 29.5K. Likes: 130. Position: Filmmaker & Editor",
         video: "",
         instagram: "https://www.instagram.com/reel/DYnIPnphy9r/?hl=es",
         instagramEmbed: "https://www.instagram.com/reel/DYnIPnphy9r/?hl=es",
