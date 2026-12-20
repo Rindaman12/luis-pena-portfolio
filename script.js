@@ -94,9 +94,9 @@ const projects = {
     title: "T-Jireh School",
     description: "A cinema-theatre production for T-Jireh School in Caracas, combining stage performance with a cinematographic visual approach.",
     role: "Camera operator and Director of Photography.",
-    video: "",
-    instagramEmbed: "https://www.instagram.com/reel/DTvkIwVkm9H/?hl=es",
-    orientation: "vertical"
+    video: "Vk9UXniGd88",
+    instagramEmbed: "",
+    orientation: "horizontal"
   }
 };
 
@@ -374,14 +374,133 @@ const brandGalleries = {
 
   "once-once": {
     name: "Once Once",
-    category: "SOCIAL MEDIA DYNAMICS",
-    description: "Audiovisual content created for social media dynamics by Once Once.",
+    category: "BRAND / COMMERCIAL",
+    description: "Selected audiovisual work associated with Arcos Dorados.",
     projects: [
       {
-        title: "Once Once Social Media Dynamics",
-        description: "Promotional video content created for a social media dynamic at San Ignacio Shopping Mall.",
-        instagram: "",
-        instagramEmbed: "",
+        title: "Provocacion 1",
+        description: "Audiovisual project. Views: 14.1K. Likes: 311. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DPKjVwvjOb2/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPKjVwvjOb2/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Provocacion Panetonne 2",
+        description: "Audiovisual project. Views: 10.5K. Likes: 300. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DQxmu5BDAmE/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DQxmu5BDAmE/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Provocacion Navidad Marielitas",
+        description: "Audiovisual project. Views: 7234. Likes: 124. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DSdnFwkDhUw/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DSdnFwkDhUw/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Colaboracion Bob Esponja",
+        description: "Audiovisual project. Views: 32.7K. Likes: 444. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DSnzIwiksZr/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DSnzIwiksZr/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Campaña Navidad Marielitas",
+        description: "Audiovisual project. Views: 38.7K. Likes: 1546. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DSpvEPUjYrm/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DSpvEPUjYrm/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Colaboracion Bob Esponja",
+        description: "Audiovisual project. Views: 35.9K. Likes: 634. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DS07TsDjapB/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DS07TsDjapB/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Provocacion Torta 1",
+        description: "Audiovisual project. Views: 87.2K. Likes: 4616. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DTd_haxjqG7/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DTd_haxjqG7/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Provocacion Marielitas",
+        description: "Audiovisual project. Views: 15.4K. Likes: 345. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DT1IWLBkmEq/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DT1IWLBkmEq/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Resumen Cines Bob Esponja",
+        description: "Audiovisual project. Views: 24.7K. Likes: 463. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DT_ZllBDuEj/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DT_ZllBDuEj/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Resumen San Ignacio",
+        description: "Audiovisual project. Views: 2569. Likes: 104. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DUs19Jsjj5A/?hl=ess",
+        instagramEmbed: "https://www.instagram.com/reel/DUs19Jsjj5A/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Playa La Guaira",
+        description: "Audiovisual project. Views: 5533. Likes: 120. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DU_umsDDlNw/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DU_umsDDlNw/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Playa La Guaira 2",
+        description: "Audiovisual project. Views: 5201. Likes: 118. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DVPMA7ujo5_/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DVPMA7ujo5_/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Playa La Guaira 3",
+        description: "Audiovisual project. Views: 24.7K. Likes: 729. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DWHW8QTDtvZ/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWHW8QTDtvZ/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Kurios Competition",
+        description: "Audiovisual project. Views: 15.8K. Likes: 305. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DWUslwtjvhh/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWUslwtjvhh/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Playa La Guaira 4",
+        description: "Audiovisual project. Views: 12.2K. Likes: 381. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DWxBOCqDh1T/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWxBOCqDh1T/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Plan B",
+        description: "Audiovisual project. Views: 17.3K. Likes: 351. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DXSe71Xjohz/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DXSe71Xjohz/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Once Once CC San Ignacio",
+        description: "Audiovisual project. Views: 144K. Likes: 7853. Position: Editor",
+        instagram: "https://www.instagram.comn/reel/DTYvazAjvPN/",
+        instagramEmbed: "https://www.instagram.comn/reel/DTYvazAjvPN/",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamicas Gaitas San Ignacio",
+        description: "Audiovisual project. Views: 175K. Likes: 5525. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DRajMoNDvB7/",
+        instagramEmbed: "https://www.instagram.com/reel/DRajMoNDvB7/",
         orientation: "vertical"
       }
     ]
