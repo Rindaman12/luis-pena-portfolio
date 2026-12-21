@@ -71,7 +71,7 @@ const projects = {
 
   "panque": {
     category: "COMMERCIAL CONTENT",
-    title: "Provocación Panque",
+    title: "Panque Temptation",
     description: "A commercial audiovisual piece developed for brand communication. The selected project results recorded 86.4K views.",
     role: "Commercial audiovisual content creation.",
     video: "",
