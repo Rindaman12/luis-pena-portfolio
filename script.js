@@ -865,7 +865,7 @@ const brandGalleries = {
         orientation: "vertical"
       },
       {
-        title: "Perros Calientes",
+        title: "Hot Dogs",
         description: "Audiovisual project. Views: 3788. Likes: 165. Position: Editor",
         instagram: "https://www.instagram.com/reel/DRLK8zEDw0c/",
         instagramEmbed: "https://www.instagram.com/reel/DRLK8zEDw0c/",
@@ -929,7 +929,7 @@ const brandGalleries = {
     description: "Selected branded audiovisual content.",
     projects: [
       {
-        title: "Nueva Imagen 2",
+        title: "New Look 2",
         description: "Audiovisual project. Views: 40.1K. Likes: 935. Position: Filmmaker",
         instagram: "https://www.instagram.com/reel/DP6s_w4jFV7/?hl=es",
         instagramEmbed: "https://www.instagram.com/reel/DP6s_w4jFV7/?hl=es",
@@ -957,7 +957,7 @@ const brandGalleries = {
         orientation: "vertical"
       },
       {
-        title: "Nueva Imagen",
+        title: "New Look",
         description: "Audiovisual project. Views: 1689. Likes: 46. Position: Editor",
         instagram: "https://www.instagram.com/reel/DTTQhROkg1w/?hl=es",
         instagramEmbed: "https://www.instagram.com/reel/DTTQhROkg1w/?hl=es",
@@ -1070,7 +1070,7 @@ const brandGalleries = {
         orientation: "vertical"
       },
       {
-        title: "Entrenar Con Borifor",
+        title: "Train with Borifor",
         description: "Audiovisual project. Views: 962. Likes: 18. Position: Filmmaker & Editor",
         instagram: "https://www.instagram.com/reel/DWXRcb-B_QX/?hl=es",
         instagramEmbed: "https://www.instagram.com/reel/DWXRcb-B_QX/?hl=es",
