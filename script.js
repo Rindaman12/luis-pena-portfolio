@@ -740,8 +740,8 @@ const brandGalleries = {
       {
         title: "No Todo Es Lo Que Parece",
         description: "Audiovisual project. Views: 1985. Likes: 75. Position: Filmmaker & Editor",
-        instagram: "https://www.instagram.com/reel/?hl=es",
-        instagramEmbed: "https://www.instagram.com/reel/?hl=es",
+        instagram: "https://www.instagram.com/reel/DQu2JM3D9w4/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DQu2JM3D9w4/?hl=es",
         orientation: "vertical"
       },
       {
