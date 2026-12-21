@@ -774,24 +774,38 @@ const brandGalleries = {
     description: "Selected branded audiovisual content.",
     projects: [
       {
-        title: "Project 01",
-        description: "Video project — visual assets and details to be added.",
-        instagram: "",
-        instagramEmbed: "",
+        title: "Intriga Nueva Imagen",
+        description: "Audiovisual project. Views: 3548. Likes: 69. Position: Filmmaker and Editor",
+        instagram: "https://www.instagram.com/reel/DPUmuFUDMOs/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPUmuFUDMOs/?hl=es",
         orientation: "vertical"
       },
       {
-        title: "Project 02",
-        description: "Video project — visual assets and details to be added.",
-        instagram: "",
-        instagramEmbed: "",
+        title: "Nueva Imagen",
+        description: "Audiovisual project. Views: 1689. Likes: 46. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DTTQhROkg1w/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DTTQhROkg1w/?hl=es",
         orientation: "vertical"
       },
       {
-        title: "Project 03",
-        description: "Video project — visual assets and details to be added.",
-        instagram: "",
-        instagramEmbed: "",
+        title: "Sobre San Valentin",
+        description: "Audiovisual project. Views: 4315. Likes: 60. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DUlFVGLjKAS/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DUlFVGLjKAS/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Nueva Imagen 2",
+        description: "Audiovisual project. Views: 40.1K. Likes: 935. Position: Filmmaker",
+        instagram: "https://www.instagram.com/reel/DP6s_w4jFV7/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DP6s_w4jFV7/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Trend Letty",
+        description: "Audiovisual project. Views: 2101. Likes: 49. Position: Filmmaker and Editor",
+        instagram: "https://www.instagram.com/reel/DTvkIwVkm9H/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DTvkIwVkm9H/?hl=es",
         orientation: "vertical"
       }
     ]
