@@ -693,8 +693,163 @@ const brandGalleries = {
   "toyota": {
     name: "Toyota",
     category: "COMMERCIAL / BRAND",
-    description: "Selected audiovisual work associated with Toyota.",
-    projects: []
+    description: "Selected audiovisual work associated with Toyota Dealership.",
+    projects: [
+      {
+        title: "Toyota App",
+        description: "Audiovisual project. Views: 1780. Likes: 46. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DPCou9Nj-LA/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPCou9Nj-LA/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Mantenimiento Programado",
+        description: "Audiovisual project. Views: 1585. Likes: 45. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DPPhM4SD0bq/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPPhM4SD0bq/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Usado Toyota",
+        description: "Audiovisual project. Views: 2728. Likes: 146. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DPmr6W9j0An/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPmr6W9j0An/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Cambia Tu Bolsa De Aire",
+        description: "Audiovisual project. Views: 2353. Likes: 57. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DPxAuWYjzqo/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPxAuWYjzqo/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Somos Ltocars Aragua",
+        description: "Audiovisual project. Views: 2323. Likes: 120. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DQIL3vqj3Aa/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DQIL3vqj3Aa/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Consentir Tu Toyota",
+        description: "Audiovisual project. Views: 2785. Likes: 120. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DQXn2opD4Wt/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DQXn2opD4Wt/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "No Todo Es Lo Que Parece",
+        description: "Audiovisual project. Views: 1985. Likes: 75. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Regalo Para Tu Toyota",
+        description: "Audiovisual project. Views: 2011. Likes: 56. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DR5cmB5j0dQ/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DR5cmB5j0dQ/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Iniciar 2026",
+        description: "Audiovisual project. Views: 1886. Likes: 42. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DTbYdiHD6i2/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DTbYdiHD6i2/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Proposito 2026",
+        description: "Audiovisual project. Views: 2213. Likes: 53. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DTlqM9_Dwqb/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DTlqM9_Dwqb/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Flotilla De Vehiculos 2026",
+        description: "Audiovisual project. Views: 16.4K. Likes: 157. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DUJptKqj6Dx/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DUJptKqj6Dx/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Extender Garantia De Vehiculos 2026",
+        description: "Audiovisual project. Views: 12.6K. Likes: 160. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DUbvJuXD8vH/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DUbvJuXD8vH/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "San Valentin 2026",
+        description: "Audiovisual project. Views: 3941. Likes: 80. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DUokEAND1R9/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DUokEAND1R9/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Carnaval 2026",
+        description: "Audiovisual project. Views: 2935. Likes: 64. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DUs1_nlEZEo/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DUs1_nlEZEo/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Mantenimiento Programado 2026",
+        description: "Audiovisual project. Views: 1584. Likes: 40. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DV10qMOjwOD/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DV10qMOjwOD/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Mantenimiento Preventivo 2026",
+        description: "Audiovisual project. Views: 15.6K. Likes: 119. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DWFYBKOD-vi/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWFYBKOD-vi/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Poliza De Tu Toyota Seguro 2026",
+        description: "Audiovisual project. Views: 4667. Likes: 151. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DWzn6_Bj0Xx/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWzn6_Bj0Xx/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "5 Datos Que No Sabias Sobre El Yaris Cross",
+        description: "Audiovisual project. Views: 13.3K. Likes: 327. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DXsQH7sj316/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DXsQH7sj316/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Te Presentamos Kinto",
+        description: "Audiovisual project. Views: 1483. Likes: 36. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DXuzuOtD_IM/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DXuzuOtD_IM/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Feria De Usados Toyota",
+        description: "Audiovisual project. Views: 2026. Likes: 62. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DYkFIOJRd7x/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DYkFIOJRd7x/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Trend Yaris Cross 2026",
+        description: "Audiovisual project. Views: 8185. Likes: 121. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DY8EX0Nvsg-/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DY8EX0Nvsg-/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Valvula EGR 2026",
+        description: "Audiovisual project. Views: 21.1K. Likes: 407. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DZGaVSWPc9E/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DZGaVSWPc9E/?hl=es",
+        orientation: "vertical"
+      }
+    ]
   },
 
   "gsocials": {
