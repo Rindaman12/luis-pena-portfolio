@@ -846,24 +846,24 @@ const brandGalleries = {
     description: "Selected branded audiovisual content.",
     projects: [
       {
-        title: "Project 01",
-        description: "Video project — visual assets and details to be added.",
-        instagram: "",
-        instagramEmbed: "",
+        title: "Feliz Dia De Las Madres",
+        description: "Audiovisual project. Views: 3841. Likes: 289. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DYJ9xzklLvo/",
+        instagramEmbed: "https://www.instagram.com/reel/DYJ9xzklLvo/",
         orientation: "vertical"
       },
       {
-        title: "Project 02",
-        description: "Video project — visual assets and details to be added.",
-        instagram: "",
-        instagramEmbed: "",
+        title: "Cuantos Pañales Necesita Tu Bebe",
+        description: "Audiovisual project. Views: 8381. Likes: 258. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DYVcdLohhAy/",
+        instagramEmbed: "https://www.instagram.com/reel/DYVcdLohhAy/",
         orientation: "vertical"
       },
       {
-        title: "Project 03",
-        description: "Video project — visual assets and details to be added.",
-        instagram: "",
-        instagramEmbed: "",
+        title: "El Tesoro Al Final Del ArcoIris",
+        description: "Audiovisual project. Views: 8381. Likes: 258. Position: Filmmaker",
+        instagram: "https://www.instagram.com/reel/DY5gnyiRgW3/",
+        instagramEmbed: "https://www.instagram.com/reel/DY5gnyiRgW3/",
         orientation: "vertical"
       }
     ]
