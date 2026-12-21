@@ -815,13 +815,116 @@ const brandGalleries = {
     name: "Borifor",
     category: "BRANDED CONTENT",
     description: "A selection of twelve audiovisual projects created for Borifor.",
-    projects: Array.from({ length: 12 }, (_, index) => ({
-      title: `Project ${String(index + 1).padStart(2, "0")}`,
-      description: "Video project — visual assets and details to be added.",
-      instagram: "",
-      instagramEmbed: "",
-      orientation: "vertical"
-    }))
+      projects: [
+      {
+        title: "Dinamica Vinotinto",
+        description: "Audiovisual project. Views: 2996. Likes: 63. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DOYy4FmgpJ_/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DOYy4FmgpJ_/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Frescura Y Comodidad",
+        description: "Audiovisual project. Views: 2515. Likes: 76. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DPKXNYYkp9h/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPKXNYYkp9h/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Transition Borifor",
+        description: "Audiovisual project. Views: 2950. Likes: 107. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DPe9qi9jDnT/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DPe9qi9jDnT/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Parkour",
+        description: "Audiovisual project. Views: 1843. Likes: 65. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DRVaHSPCJyp/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DRVaHSPCJyp/?hl=es",
+        orientation: "vertical"
+      },
+         
+      {
+        title: "Parkour 2",
+        description: "Audiovisual project. Views: 1765. Likes: 106. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DRvKBI0EtZF/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DRvKBI0EtZF/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Transition Borifor 2",
+        description: "Audiovisual project. Views: 2706. Likes: 55. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DSa7nJSDjop/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DSa7nJSDjop/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Comenzar Rutina Crossfit",
+        description: "Audiovisual project. Views: 3047. Likes: 153. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DTgdC_YEgz7/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DTgdC_YEgz7/?hl=es",
+        orientation: "vertical"
+      },
+      
+      {
+        title: "Cosas Para Saber Crossfit",
+        description: "Audiovisual project. Views: 2799. Likes: 124. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DT3oOa4kt-Y/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DT3oOa4kt-Y/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Borifor Te Mantiene Fresco",
+        description: "Audiovisual project. Views: 1716. Likes: 48. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DUJpxINkpBJ/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DUJpxINkpBJ/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Se Viene Semana Santa",
+        description: "Audiovisual project. Views: 4059. Likes: 125. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DVRw1-hEQPn/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DVRw1-hEQPn/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Se Viene Semana Santa 2",
+        description: "Audiovisual project. Views: 8224. Likes: 108. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DWCrFywlPzq/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWCrFywlPzq/?hl=es",
+        orientation: "vertical"
+      },
+         
+      {
+        title: "Transition Borifor 3",
+        description: "Audiovisual project. Views: 16K. Likes: 228. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DWKZedahxlO/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWKZedahxlO/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Entrenar Con Borifor",
+        description: "Audiovisual project. Views: 962. Likes: 18. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DWXRcb-B_QX/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DWXRcb-B_QX/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dia Del Ciclista",
+        description: "Audiovisual project. Views: 22K. Likes: 1483. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DXKuUQTkTLh/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DXKuUQTkTLh/?hl=es",
+        orientation: "vertical"
+      },
+      {
+        title: "Dinamica Borifor",
+        description: "Audiovisual project. Views: 12.1K. Likes: 504. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DXVEk8qBa__/?hl=es",
+        instagramEmbed: "https://www.instagram.com/reel/DXVEk8qBa__/?hl=es",
+        orientation: "vertical"
+      }
+    ]
   },
 
   "procarton": {
