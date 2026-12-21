@@ -830,11 +830,31 @@ const brandGalleries = {
     description: "Selected commercial audiovisual content.",
     projects: [
       {
-        title: "¿Sabes cómo se produce una caja de carton?",
-        description: "Audiovisual project. Views: 2930. Likes: 61. Position: Editor",
-        video: "nt95LjF7Yng",
-        instagram: "https://www.instagram.com/procartonvzla/reel/DSLhK94khe_/",
-        instagramEmbed: "",
+        title: "Como Se Hace Una Caja De Carton",
+        description: "Audiovisual project. Views: 40.9K. Likes: 542. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DSLhK94khe_/",
+        instagramEmbed: "https://www.instagram.com/reel/DSLhK94khe_/",
+        orientation: "vertical"
+      },
+      {
+        title: "Como Cotizar Con Nosotros",
+        description: "Audiovisual project. Views: 9151. Likes: 101. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DU9JsDLAWTJ/",
+        instagramEmbed: "https://www.instagram.com/reel/DU9JsDLAWTJ/",
+        orientation: "vertical"
+      },
+      {
+        title: "Fabricacion De Tu Caja",
+        description: "Audiovisual project. Views: 11.9K. Likes: 104. Position: Editor",
+        instagram: "https://www.instagram.com/reel/DXh4hbjDxLT/",
+        instagramEmbed: "https://www.instagram.com/reel/DXh4hbjDxLT/",
+        orientation: "vertical"
+      },
+      {
+        title: "Cajas Resistentes",
+        description: "Audiovisual project. Views: 11.7K. Likes: 76. Position: Filmmaker & Editor",
+        instagram: "https://www.instagram.com/reel/DYVbioAPF0E/",
+        instagramEmbed: "https://www.instagram.com/reel/DYVbioAPF0E/",
         orientation: "vertical"
       }
     ]
