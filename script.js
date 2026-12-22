@@ -52,7 +52,7 @@ const projects = {
   "gaitas": {
     category: "DIGITAL CONTENT · SOCIAL MEDIA DYNAMICS",
     title: "San Ignacio Gaitas Social Media Dynamics",
-    description: "Audiovisual content created for a social media dynamic developed by the San Ignacio brand. The selected project results recorded 175K views.",
+    description: "Audiovisual content created for a social media dynamic developed by the Once Once brand. The selected project results recorded 175K views.",
     role: "Audiovisual content creation for social media.",
     video: "",
     instagramEmbed: "https://www.instagram.com/reel/DRajMoNDvB7/",
