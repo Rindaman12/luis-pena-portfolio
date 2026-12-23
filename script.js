@@ -1129,7 +1129,7 @@ const brandGalleries = {
       },
       {
         title: "The Treasure at the End of the Rainbow",
-        description: "Audiovisual project. Views: 8381. Likes: 258. Position: Filmmaker",
+        description: "Audiovisual project. Views: 3865. Likes: 229. Position: Filmmaker",
         instagram: "https://www.instagram.com/reel/DY5gnyiRgW3/",
         instagramEmbed: "https://www.instagram.com/reel/DY5gnyiRgW3/",
         orientation: "vertical"
